@@ -462,7 +462,7 @@ async function requestBackendAndRestart(daily){
       }
     }
   }catch(err){console.error('[PlayAgain] unexpected',err&&err.message)}
-  finally{restore();againBusy=false;startGame(daily)}
+  finally{againBusy=false;/* Backend request finished: reload the whole site (all data is already saved in LocalStorage) */location.reload()}
 }
 /* In-place game UI update: never rebuilds the page, keeps timer/state/scroll */
 /* Emoji lives renderer: ❤️ active, 🩶 depleted */
