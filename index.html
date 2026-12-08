@@ -1,823 +1,3686 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Math476m9 – Fun Math Challenge &amp; Brain Training Game</title>
-<meta name="description" content="Math476m9 is a fun math challenge game for brain training. Practice addition, subtraction, multiplication and division, play daily challenges, earn coins, unlock themes and avatars, and build your streak.">
-<meta name="author" content="Math476m9">
-<meta name="application-name" content="Math476m9">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://math476m9.vercel.app/">
-<meta name="theme-color" content="#7562E8">
-<meta name="apple-mobile-web-app-title" content="Math476m9">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<link rel="manifest" href="manifest.json">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Math476m9">
-<meta property="og:title" content="Math476m9 – Fun Math Challenge &amp; Brain Training Game">
-<meta property="og:description" content="Practice addition, subtraction, multiplication and division, play daily challenges, earn coins and build your streak with Math476m9.">
-<meta property="og:url" content="https://math476m9.vercel.app/">
-<meta property="og:image" content="https://math476m9.vercel.app/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Math476m9 logo with the text Fun Math Challenge and Brain Training Game">
-<meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Math476m9 – Fun Math Challenge &amp; Brain Training Game">
-<meta name="twitter:description" content="Practice addition, subtraction, multiplication and division, play daily challenges, earn coins and build your streak with Math476m9.">
-<meta name="twitter:image" content="https://math476m9.vercel.app/og-image.png">
-<meta name="twitter:image:alt" content="Math476m9 logo with the text Fun Math Challenge and Brain Training Game">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Math476m9",
-  "alternateName": ["Math476m9 Math Challenge", "Math476m9 Game"],
-  "url": "https://math476m9.vercel.app/",
-  "inLanguage": "en"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Math476m9",
-  "url": "https://math476m9.vercel.app/",
-  "description": "A mobile-first math challenge and brain training game with addition, subtraction, multiplication, division, daily challenges, coins and achievements.",
-  "applicationCategory": "GameApplication",
-  "operatingSystem": "Any",
-  "browserRequirements": "Requires JavaScript and a modern web browser",
-  "image": "https://math476m9.vercel.app/og-image.png",
-  "inLanguage": "en"
-}
-</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+    <title>Upload App</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
 <style>
-:root{--gx:clamp(16px,3vw,36px);--p:#7562E8;--s:#6B8DFF;--bg:#F7F8FC;--card:#fff;--tx:#20243A;--t2:#858BA2;--gold:#F4BE52;--ok:#36B889;--er:#F16F75;--line:#ECEEF6}
-body[data-dark=true]{--bg:#12141F;--card:#1C1F30;--tx:#ECEEF8;--t2:#9AA0BA;--line:#2A2E45}
-body[data-theme=ocean]{--p:#1D9BC9;--s:#38C6D9}
-body[data-theme=sunset]{--p:#F2785C;--s:#F5A25D}
-body[data-theme=galaxy]{--p:#5B3FD1;--s:#B04FE0}
-body[data-theme=neon]{--p:#10C98F;--s:#2D7CFF}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-#app{width:100%;height:100vh;height:100dvh;margin:0;display:flex;flex-direction:column;background:var(--bg);position:relative;overflow:hidden}
-#view{flex:1;min-width:0;position:relative;overflow-y:auto;overflow-x:hidden;padding:calc(16px + env(safe-area-inset-top)) max(var(--gx),env(safe-area-inset-right)) 24px max(var(--gx),env(safe-area-inset-left))}
-#nav{display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
-#nav button{flex:1;border:0;background:none;color:var(--t2);padding:6px 0;font-size:12px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;position:relative;min-height:48px}
-#nav button.on{color:var(--p);font-weight:700}
-#nav button.on::before{content:"";position:absolute;top:-7px;width:28px;height:3px;border-radius:3px;background:var(--p)}
-h1{font-size:26px;margin:8px 0 4px}h2{font-size:18px;margin:0}h3{font-size:15px;margin:18px 0 10px}
-.t2{color:var(--t2);font-size:14px}.c{text-align:center}b{font-weight:700}
-.page{animation:pg .28s ease}@keyframes pg{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-#view.same .page{animation:none}
-.card{background:var(--card);border-radius:20px;padding:16px;box-shadow:0 2px 10px rgba(32,36,58,.06);margin-bottom:12px}
-.hero{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;border-radius:22px;padding:18px;margin-bottom:12px}
-.row{display:flex;align-items:center;gap:10px}.sp{justify-content:space-between}.grow{flex:1;min-width:0}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stat{background:var(--card);border-radius:16px;padding:14px;box-shadow:0 2px 10px rgba(32,36,58,.05)}
-.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:var(--t2)}
-.btn{width:100%;border:0;border-radius:16px;padding:15px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--p),var(--s));cursor:pointer;margin-top:14px;transition:transform .1s}
-.btn:active,.opt:active,.chip:active{transform:scale(.97)}
-.btn.sm{width:auto;padding:9px 16px;font-size:14px;margin:0;border-radius:12px}
-.btn.ghost{background:var(--card);color:var(--p);border:1.5px solid var(--p)}
-.btn.red{background:var(--er)}.btn[disabled]{opacity:.5;cursor:default}
-.ib{border:0;background:var(--card);width:42px;height:42px;border-radius:14px;color:var(--tx);display:grid;place-items:center;cursor:pointer;flex:none}
-.top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-input,select{width:100%;padding:14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--tx);font-size:16px;margin:6px 0 12px}
-input:focus{outline:2px solid var(--p);border-color:transparent}
-label{font-size:13px;font-weight:600}
-.pw{position:relative}.pw input{padding-right:52px}.lnk{position:absolute;right:2px;top:6px;bottom:12px;width:46px;border:0;background:none;color:var(--t2);cursor:pointer;padding:0;display:grid;place-items:center;border-radius:12px}.lnk:hover,.lnk[aria-pressed=true]{color:var(--p)}.lnk:focus-visible{outline:2px solid var(--p)}
-a[data-a]{color:var(--p);font-weight:600;cursor:pointer}
-.err{color:var(--er);font-size:13px;min-height:18px;margin:8px 0}.ok-t{color:var(--ok)}
-.note{font-size:11px;color:var(--t2);text-align:center;margin-top:20px}
-.logo{width:76px;height:76px;border-radius:24px;margin:20px auto 8px;box-shadow:0 8px 24px rgba(117,98,232,.35);overflow:hidden}.logo img{width:100%;height:100%;object-fit:cover;display:block}.logo.tro{background:linear-gradient(135deg,var(--p),var(--s));display:grid;place-items:center}
-.auth{padding-top:10px}.auth h1,.auth>p.t2{text-align:center}
-.btn.gg{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--tx);border:1.5px solid var(--line);background:var(--card)}.or{display:flex;align-items:center;gap:10px;color:var(--t2);font-size:12px;margin:16px 0 0}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
-.splash{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(160deg,var(--p),var(--s));color:#fff;margin:0;padding:16px}
-.splash .logo{animation:fl 2s ease-in-out infinite}
-@keyframes fl{50%{transform:translateY(-8px)}}
-.ld{width:120px;height:5px;border-radius:5px;background:rgba(255,255,255,.3);overflow:hidden}.ld i{display:block;height:100%;background:#fff;animation:ldg 1.4s ease forwards}
-@keyframes ldg{from{width:0}to{width:100%}}
-.av{border-radius:50%;padding:3px;display:grid;place-items:center;flex:none}
-.av>div{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;color:#fff}
-.modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.mode{background:var(--card);border-radius:18px;padding:14px;display:flex;align-items:center;gap:10px;border:0;color:var(--tx);font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 2px 10px rgba(32,36,58,.05)}
-.sym{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:22px;font-weight:700;flex:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
-.chip{border:1.5px solid var(--line);background:var(--card);color:var(--tx);border-radius:14px;padding:11px 16px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px}
-.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
-.bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--s));border-radius:8px;transition:width .4s}
-.bar.t i{transition:width 1s linear;background:var(--gold)}
-.gtop{display:flex;align-items:center;justify-content:space-between}.qn{font-weight:700}.tmr{display:flex;align-items:center;gap:5px;color:var(--p);font-size:17px}
-.gstat{display:flex;justify-content:space-between;font-size:13px;color:var(--t2);align-items:center}.gstat span{display:flex;gap:4px;align-items:center}.gstat b{color:var(--tx)}
-.qcard{background:var(--card);border-radius:22px;padding:34px 12px;text-align:center;font-size:36px;font-weight:800;margin:14px 0;box-shadow:0 2px 10px rgba(32,36,58,.06);word-break:break-word}
-.qcard.in{animation:pg .3s ease}
-.hint{background:rgba(244,190,82,.18);border-radius:14px;padding:12px;font-size:14px;margin-bottom:12px}
-.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.opt{border:2px solid var(--line);background:var(--card);color:var(--tx);border-radius:18px;padding:20px 6px;font-size:22px;font-weight:700;cursor:pointer;transition:transform .1s,background .2s}
-.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff;animation:pop .35s}
-.opt.bad{background:var(--er);border-color:var(--er);color:#fff;animation:shk .35s}
-@keyframes pop{50%{transform:scale(1.06)}}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
-.acts button{border:1.5px solid var(--line);background:var(--card);color:var(--tx);border-radius:14px;padding:10px 4px;font-size:12px;font-weight:600;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:56px}
-.list .it{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.list .it:last-child{border:0}
-.pos{color:var(--ok);font-weight:700}.neg{color:var(--er);font-weight:700}
-.empty{text-align:center;color:var(--t2);padding:26px 10px;font-size:14px}
-.tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px;padding-bottom:4px}.tabs .chip{white-space:nowrap}
-.sw{width:50px;height:30px;border-radius:30px;border:0;background:var(--line);position:relative;cursor:pointer;flex:none}
-.sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .2s}
-.sw.on{background:var(--p)}.sw.on::after{left:23px}
-.pre{width:48px;height:48px;border-radius:14px;flex:none}
-.lock{opacity:.45}
-#modal{position:absolute;inset:0;background:rgba(20,22,40,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
-#modal.show{display:flex}.mbox{background:var(--card);border-radius:24px;padding:22px;width:100%;max-height:80%;overflow:auto;animation:pop .25s}
-.mbox h2{margin-bottom:8px}.mbox p{color:var(--t2);font-size:14px;line-height:1.5}
-#toast{position:absolute;left:16px;right:16px;top:calc(12px + env(safe-area-inset-top));z-index:60;display:flex;flex-direction:column;gap:8px;pointer-events:none}
-.tt{background:var(--tx);color:var(--bg);padding:12px 16px;border-radius:14px;font-size:14px;animation:pg .25s}.tt.good{background:var(--ok);color:#fff}.tt.bad{background:var(--er);color:#fff}
-.fl{position:fixed;z-index:70;font-weight:800;color:var(--gold);font-size:22px;pointer-events:none;animation:up 1s ease forwards;text-shadow:0 1px 4px rgba(0,0,0,.3)}
-@keyframes up{to{transform:translateY(-70px);opacity:0}}
-.cf{position:fixed;top:-10px;width:9px;height:14px;z-index:70;animation:fall 2.2s linear forwards;pointer-events:none}
-@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
-/* ===== Responsive layer ===== */
-h1{font-size:clamp(24px,1.2vw + 18px,32px)}
-.page{width:100%;max-width:760px;margin-inline:auto}
-#view[data-v=home] .page{max-width:1120px}
-#view[data-v=shop] .page{max-width:1000px}
-#view[data-v=profile] .page{max-width:900px}
-#view:is([data-v=challenge],[data-v=game]) .page{max-width:720px}
-#view[data-v=result] .page{max-width:640px}
-#view:is([data-v=login],[data-v=signup],[data-v=forgot]) .page{max-width:440px}
-#view[data-v=loading] .page,.splash.page{max-width:none;margin:0}
-.splash{position:absolute;inset:0;height:auto}
-.grid2,.opts,.modes{grid-template-columns:repeat(2,minmax(0,1fr))}
-.stat b{font-size:clamp(18px,1vw + 14px,22px)}.stat span{overflow-wrap:anywhere}
-.btn.sm{min-height:40px}.card.row .btn{flex:none}
-.hero .row.sp,.card>.row.sp{flex-wrap:wrap}
-.list .it>.grow{min-width:0;overflow-wrap:anywhere}
-.qcard{padding:clamp(24px,5vw,48px) 12px;font-size:clamp(28px,6.5vw,52px)}
-.opt{padding:clamp(16px,2.6vw,26px) 6px;font-size:clamp(20px,3.2vw,28px);min-height:60px}
-.gstat{flex-wrap:wrap;gap:6px 12px}
-.shopg{display:grid;gap:12px;grid-template-columns:1fr}.shopg>.card{margin:0}
-.mbox{width:min(100%,460px);max-height:min(80%,calc(100dvh - 40px));overflow-wrap:anywhere}
-#modal{padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
-#toast{left:50%;right:auto;transform:translateX(-50%);width:min(440px,calc(100% - 32px))}
-#nav{justify-content:center;padding-left:max(8px,env(safe-area-inset-left));padding-right:max(8px,env(safe-area-inset-right))}
-#nav button{max-width:160px}
-:is(.btn,.chip,.opt,.mode,.ib,.sw,.acts button,#nav button,a[data-a]):focus-visible{outline:2px solid var(--p);outline-offset:2px}
-@media(hover:hover){.mode:hover{box-shadow:inset 0 0 0 2px var(--p)}.chip:hover,.ib:hover,.acts button:hover,.opt:not([disabled]):hover{border-color:var(--p)}}
-@media(max-width:359px){.modes{grid-template-columns:1fr}h2{font-size:16px}.btn{padding:13px}.chip{padding:10px 12px}.mode{padding:12px 10px;font-size:14px}}
-@media(max-height:520px) and (orientation:landscape){#nav button{min-height:40px;padding:3px 0}.qcard{padding:14px 12px}.logo{margin-top:6px}.opt{min-height:48px;padding-block:12px}}
-@media(min-width:600px){
-#view:is([data-v=login],[data-v=signup],[data-v=forgot]){display:flex;flex-direction:column;background:linear-gradient(160deg,color-mix(in srgb,var(--p) 10%,var(--bg)),var(--bg))}
-#view:is([data-v=login],[data-v=signup],[data-v=forgot]) .page{margin:auto;background:var(--card);border-radius:28px;padding:20px 32px 28px;box-shadow:0 12px 40px rgba(32,36,58,.10)}
-}
-@media(min-width:720px){
-.grid2{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.mbox .grid2{grid-template-columns:1fr 1fr}
-.shopg{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
-.acts,.opts{gap:12px}
-.home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;align-items:start;grid-template-areas:"top top" "hero daily" "modes stats" "recent recent"}
-.home.nodaily{grid-template-areas:"top top" "hero hero" "modes stats" "recent recent"}
-.s-top{grid-area:top}.s-hero{grid-area:hero}.s-daily{grid-area:daily}.s-modes{grid-area:modes}.s-stats{grid-area:stats}.s-recent{grid-area:recent}
-.s-hero,.s-daily{display:flex;align-self:stretch}.s-hero>.hero,.s-daily>.card{flex:1;margin:0}
-.s-daily>.card{display:flex;align-items:center}.s-daily>.card>.row{width:100%}
-.home h3{margin-top:0}.s-top .top{margin-bottom:0}.home section>.card:last-child{margin-bottom:0}
-}
-@media(min-width:1024px){
-#app{flex-direction:row}
-.home{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
-#nav{order:-1;flex:none;flex-direction:column;justify-content:flex-start;width:clamp(200px,17vw,248px);gap:6px;overflow-y:auto;border-top:0;border-right:1px solid var(--line);padding:calc(24px + env(safe-area-inset-top)) 14px 20px max(14px,env(safe-area-inset-left))}
-#nav::before{content:"Math476m9";font-weight:800;font-size:20px;padding:4px 14px 20px;color:var(--p)}
-#nav button{flex:none;max-width:none;flex-direction:row;justify-content:flex-start;gap:12px;font-size:15px;padding:12px 14px;border-radius:14px;min-height:48px}
-#nav button:hover{background:color-mix(in srgb,var(--p) 8%,transparent)}
-#nav button.on{background:color-mix(in srgb,var(--p) 14%,transparent)}
-#nav button.on::before{top:12px;bottom:12px;left:-14px;width:4px;height:auto;border-radius:0 4px 4px 0}
-}
-@media(min-width:1600px){#view[data-v=home] .page{max-width:1280px}#view[data-v=shop] .page{max-width:1100px}}
-/* ===== Privacy Policy & About pages ===== */
-#view:is([data-v=privacy],[data-v=about]) .page{max-width:760px}
-.doc{overflow-wrap:anywhere}
-.doc h3{margin:20px 0 6px;font-size:16px}
-.doc h3:first-child{margin-top:0}
-.doc p,.doc li{font-size:14px;line-height:1.6;color:var(--t2);margin:0 0 8px}
-.doc ul{padding-left:20px;margin:0 0 8px}
-.doc b{color:var(--tx)}
-.doc .meta{font-size:12px}
-.plink{margin-top:18px}
-.plink a{display:inline-block;padding:10px 14px;min-height:44px;line-height:24px}
-/* ===== Public landing page (static HTML in the initial response; also re-used by the router) ===== */
-#view[data-v=landing] .page{max-width:1080px}
-a.btn[data-a]{display:block;text-align:center;text-decoration:none;color:#fff}
-a.btn.ghost[data-a]{color:var(--p)}
-.landing{padding-bottom:8px;overflow-wrap:anywhere}
-.landing .lhero{text-align:center;border-radius:28px;padding:clamp(8px,2vw,24px) clamp(16px,4vw,48px) clamp(24px,4vw,48px);margin-bottom:8px}
-.landing .lhero h1{font-size:clamp(26px,2.4vw + 18px,44px);line-height:1.2;margin:12px auto 0;max-width:820px}
-.landing .lhero p{max-width:700px;margin:14px auto 0;font-size:clamp(15px,.5vw + 13px,18px);line-height:1.6;opacity:.95}
-.landing .lhero .logo{margin-top:16px}
-.lbtns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
-.lbtns .btn{width:auto;min-width:160px;margin:0;padding:14px 26px}
-.landing a.btn.w[data-a]{background:#fff;color:var(--p)}
-.landing a.btn.o[data-a]{background:transparent;color:#fff;border:2px solid #fff}
-.landing h2{font-size:clamp(20px,1vw + 16px,28px);margin:32px 0 6px;text-align:center}
-.landing .lead{text-align:center;max-width:680px;margin:0 auto 16px;font-size:15px;line-height:1.6;color:var(--t2)}
-.lgrid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
-.lgrid .card{margin:0}
-.landing .card h3{margin:0 0 6px;font-size:16px}
-.landing .card p{margin:0;font-size:14px;line-height:1.6;color:var(--t2)}
-.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px;counter-reset:st}
-.steps li{counter-increment:st;display:flex;gap:14px;align-items:flex-start;margin:0}
-.steps li::before{content:counter(st);flex:none;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--s));color:#fff;display:grid;place-items:center;font-weight:700}
-.steps li>div{min-width:0}
-.landing .lcta{text-align:center;border-radius:28px;padding:clamp(24px,4vw,44px) clamp(16px,4vw,48px);margin:32px 0 8px}
-.landing .lcta h2{margin:0 0 8px;color:#fff}
-.landing .lcta p{max-width:620px;margin:0 auto;line-height:1.6;opacity:.95}
-.lfoot{margin-top:24px;border-top:1px solid var(--line);padding-top:12px;text-align:center}
-.lfoot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 6px}
-.lfoot a{display:inline-block;padding:10px 12px;min-height:44px;line-height:24px;text-decoration:none}
-.lfoot a:hover{text-decoration:underline}
-@media(min-width:600px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:900px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* ===== Responsive banner ad (one size per device class; container is persistent, outside #view) ===== */
-#main{display:contents}
-#adbar{flex:none;display:flex;justify-content:center;align-items:center;max-width:100%;overflow:hidden;background:var(--card);border-top:1px solid var(--line);padding:4px 0;--aw:320px;--ah:50px}
-#adbar[hidden]{display:none}
-#adbar[data-cat=tablet]{--aw:468px;--ah:60px}
-#adbar[data-cat=desktop]{--aw:728px;--ah:90px}
-#adslot{flex:none;width:min(var(--aw),100%);height:var(--ah);overflow:hidden;display:flex;justify-content:center;align-items:center}
-#adslot iframe{max-width:100%;border:0;display:block}
-@media(max-width:599px){#adbar{order:2;padding-bottom:calc(4px + env(safe-area-inset-bottom))}#nav{padding-bottom:6px}}
-@media(min-width:1024px){#main{display:flex;flex-direction:column;flex:1;min-width:0;min-height:0}#adbar{order:-1;border-top:0;border-bottom:1px solid var(--line);padding:8px 0}#view{min-height:0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html {
+        font-size: 16px;
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        background: #ffffff;
+        color: #1c1c1e;
+        padding: 0 0 100px;
+        margin: 0;
+        min-height: 100vh;
+    }
+
+    ::-webkit-scrollbar {
+        width: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #f5f5f7;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: #c6c6c8;
+        border-radius: 8px;
+    }
+
+    .page-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(255, 255, 255, 0.96);
+        border-bottom: 1px solid #e5e5ea;
+        padding: 12px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 56px;
+        backdrop-filter: blur(2px);
+    }
+
+    .header-back {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border: none;
+        background: transparent;
+        color: #007aff;
+        font-size: 22px;
+        cursor: pointer;
+        border-radius: 50%;
+        transition: background 0.15s;
+        touch-action: manipulation;
+        flex-shrink: 0;
+    }
+
+    .header-title {
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: -0.3px;
+        color: #1c1c1e;
+        flex: 1;
+        text-align: center;
+        margin: 0 8px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .header-spacer {
+        width: 44px;
+        flex-shrink: 0;
+    }
+
+    .app-container {
+        max-width: 480px;
+        margin: 0 auto;
+        padding: 16px 18px 24px;
+    }
+
+    .form-section {
+        margin-bottom: 28px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        font-weight: 600;
+        color: #1c1c1e;
+        margin-bottom: 16px;
+        letter-spacing: -0.2px;
+    }
+
+    .section-divider {
+        border: none;
+        border-top: 1px solid #e5e5ea;
+        margin: 24px 0 20px;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    .form-label {
+        display: block;
+        font-size: 14px;
+        font-weight: 500;
+        color: #1c1c1e;
+        margin-bottom: 5px;
+        letter-spacing: -0.1px;
+    }
+
+    .form-label .required-ast {
+        color: #ff3b30;
+        margin-left: 2px;
+    }
+
+    .form-input,
+    .form-textarea {
+        width: 100%;
+        font-size: 16px;
+        font-family: inherit;
+        padding: 12px 14px;
+        border: 1.5px solid #d1d1d6;
+        border-radius: 10px;
+        background: #ffffff;
+        color: #1c1c1e;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        outline: none;
+        -webkit-appearance: none;
+        appearance: none;
+        touch-action: manipulation;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+        border-color: #007aff;
+        box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.15);
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+        color: #8e8e93;
+        font-weight: 400;
+    }
+
+    .form-textarea {
+        resize: vertical;
+        min-height: 90px;
+        line-height: 1.5;
+    }
+
+    .validation-msg {
+        font-size: 13px;
+        color: #ff3b30;
+        margin-top: 4px;
+        display: none;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .validation-msg.show {
+        display: flex;
+    }
+
+    .validation-msg i {
+        font-size: 14px;
+    }
+
+    .form-group.error .form-input,
+    .form-group.error .form-textarea {
+        border-color: #ff3b30;
+    }
+
+    .form-group.error .form-input:focus,
+    .form-group.error .form-textarea:focus {
+        box-shadow: 0 0 0 3px rgba(255, 59, 48, 0.12);
+    }
+
+    .upload-zone {
+        border: 1.5px dashed #d1d1d6;
+        border-radius: 12px;
+        padding: 28px 16px;
+        background: #f8f8fa;
+        text-align: center;
+        cursor: pointer;
+        transition: border-color 0.2s, background 0.2s;
+        touch-action: manipulation;
+        position: relative;
+        min-height: 120px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .upload-zone:active {
+        background: #f0f0f2;
+        border-color: #007aff;
+    }
+
+    .upload-zone.dragover {
+        border-color: #007aff;
+        background: #e8f2ff;
+    }
+
+    .upload-zone .upload-icon {
+        font-size: 32px;
+        color: #8e8e93;
+        margin-bottom: 8px;
+    }
+
+    .upload-zone .upload-title {
+        font-size: 15px;
+        font-weight: 500;
+        color: #1c1c1e;
+    }
+
+    .upload-zone .upload-sub {
+        font-size: 13px;
+        color: #8e8e93;
+        margin-top: 4px;
+    }
+
+    .upload-zone input[type="file"] {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        cursor: pointer;
+        width: 100%;
+        height: 100%;
+        touch-action: manipulation;
+    }
+
+    .logo-preview-wrap {
+        display: none;
+        margin-top: 14px;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 12px;
+        background: #f8f8fa;
+        border-radius: 10px;
+        border: 1px solid #e5e5ea;
+    }
+
+    .logo-preview-wrap.show {
+        display: flex;
+    }
+
+    .logo-preview-img {
+        width: 56px;
+        height: 56px;
+        border-radius: 10px;
+        object-fit: cover;
+        border: 1px solid #e5e5ea;
+        background: #ffffff;
+        flex-shrink: 0;
+    }
+
+    .logo-preview-info {
+        flex: 1;
+        text-align: left;
+        font-size: 14px;
+        color: #1c1c1e;
+        word-break: break-word;
+        min-width: 0;
+    }
+
+    .logo-preview-info .file-name {
+        font-weight: 500;
+    }
+
+    .logo-preview-info .file-size {
+        font-size: 13px;
+        color: #8e8e93;
+        margin-left: 6px;
+    }
+
+    .logo-replace-btn,
+    .file-replace-btn {
+        background: none;
+        border: none;
+        color: #007aff;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        padding: 6px 14px;
+        border-radius: 6px;
+        touch-action: manipulation;
+        flex-shrink: 0;
+        min-height: 36px;
+    }
+
+    .logo-replace-btn:active,
+    .file-replace-btn:active {
+        background: rgba(0, 122, 255, 0.10);
+    }
+
+    .screenshots-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+    }
+
+    .screenshot-item {
+        position: relative;
+        width: calc(33.33% - 7px);
+        max-width: 120px;
+        aspect-ratio: 9 / 16;
+        border-radius: 10px;
+        overflow: hidden;
+        border: 1px solid #e5e5ea;
+        background: #f8f8fa;
+        flex-shrink: 0;
+    }
+
+    .screenshot-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .screenshot-remove {
+        position: absolute;
+        top: 4px;
+        right: 4px;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: none;
+        background: rgba(0, 0, 0, 0.6);
+        color: #fff;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        touch-action: manipulation;
+        backdrop-filter: blur(4px);
+        transition: background 0.15s;
+        min-height: 26px;
+        min-width: 26px;
+    }
+
+    .screenshot-remove:active {
+        background: rgba(0, 0, 0, 0.8);
+    }
+
+    .screenshot-add-box {
+        width: calc(33.33% - 7px);
+        max-width: 120px;
+        aspect-ratio: 9 / 16;
+        border-radius: 10px;
+        border: 1.5px dashed #d1d1d6;
+        background: #f8f8fa;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: border-color 0.2s, background 0.2s;
+        touch-action: manipulation;
+        position: relative;
+        flex-shrink: 0;
+        min-height: 100px;
+    }
+
+    .screenshot-add-box:active {
+        background: #f0f0f2;
+        border-color: #007aff;
+    }
+
+    .screenshot-add-box i {
+        font-size: 28px;
+        color: #8e8e93;
+        margin-bottom: 2px;
+    }
+
+    .screenshot-add-box span {
+        font-size: 12px;
+        color: #8e8e93;
+    }
+
+    .screenshot-add-box input[type="file"] {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        cursor: pointer;
+        width: 100%;
+        height: 100%;
+        touch-action: manipulation;
+    }
+
+    .file-preview-wrap {
+        display: none;
+        margin-top: 14px;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 14px;
+        background: #f8f8fa;
+        border-radius: 10px;
+        border: 1px solid #e5e5ea;
+    }
+
+    .file-preview-wrap.show {
+        display: flex;
+    }
+
+    .file-preview-icon {
+        font-size: 32px;
+        color: #007aff;
+        flex-shrink: 0;
+        width: 40px;
+        text-align: center;
+    }
+
+    .file-preview-info {
+        flex: 1;
+        text-align: left;
+        font-size: 14px;
+        color: #1c1c1e;
+        word-break: break-word;
+        min-width: 0;
+    }
+
+    .file-preview-info .file-name {
+        font-weight: 500;
+    }
+
+    .file-preview-info .file-size {
+        font-size: 13px;
+        color: #8e8e93;
+        margin-left: 6px;
+    }
+
+    .bottom-action {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        padding: 14px 18px 18px;
+        border-top: 1px solid #e5e5ea;
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.04);
+        z-index: 200;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .btn-primary {
+        width: 100%;
+        padding: 16px;
+        font-size: 17px;
+        font-weight: 600;
+        font-family: inherit;
+        color: #ffffff;
+        background: #007aff;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        touch-action: manipulation;
+        transition: background 0.2s, transform 0.1s, opacity 0.2s;
+        letter-spacing: -0.2px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 44px;
+    }
+
+    .btn-primary:active {
+        background: #0066d9;
+        transform: scale(0.98);
+    }
+
+    .btn-primary:disabled {
+        opacity: 0.5;
+        transform: none;
+        pointer-events: none;
+    }
+
+    .toast-container {
+        position: fixed;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 999;
+        max-width: 420px;
+        width: 90%;
+        pointer-events: none;
+    }
+
+    .toast {
+        background: rgba(28, 28, 30, 0.92);
+        color: #ffffff;
+        padding: 14px 20px;
+        border-radius: 12px;
+        font-size: 15px;
+        font-weight: 500;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        margin-bottom: 10px;
+        pointer-events: auto;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        animation: slideDown 0.3s ease-out;
+        backdrop-filter: blur(8px);
+    }
+
+    .toast.error {
+        background: rgba(255, 59, 48, 0.92);
+    }
+
+    .toast.success {
+        background: rgba(52, 199, 89, 0.92);
+    }
+
+    .toast .toast-icon {
+        font-size: 20px;
+        flex-shrink: 0;
+    }
+
+    .toast .toast-msg {
+        flex: 1;
+        overflow-wrap: anywhere;
+    }
+
+    .toast .toast-close {
+        background: none;
+        border: none;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 18px;
+        cursor: pointer;
+        padding: 4px 8px;
+        touch-action: manipulation;
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: 420px) {
+        .app-container {
+            padding: 12px 14px 20px;
+        }
+
+        .form-input,
+        .form-textarea {
+            font-size: 15px;
+            padding: 11px 12px;
+        }
+
+        .upload-zone {
+            padding: 22px 12px;
+            min-height: 100px;
+        }
+
+        .upload-zone .upload-icon {
+            font-size: 28px;
+        }
+
+        .screenshot-item,
+        .screenshot-add-box {
+            width: calc(33.33% - 7px);
+        }
+
+        .bottom-action {
+            padding: 12px 14px 16px;
+        }
+
+        .btn-primary {
+            padding: 14px;
+            font-size: 16px;
+        }
+
+        .header-title {
+            font-size: 16px;
+        }
+    }
+
+    @media (min-width: 481px) {
+        .app-container {
+            padding: 20px 24px 30px;
+        }
+
+        .bottom-action {
+            padding: 16px 24px 20px;
+        }
+    }
+
+    .hidden {
+        display: none !important;
+    }
+
+    .form-input:focus-visible,
+    .form-textarea:focus-visible,
+    .btn-primary:focus-visible,
+    .header-back:focus-visible,
+    .logo-replace-btn:focus-visible,
+    .file-replace-btn:focus-visible,
+    .screenshot-remove:focus-visible {
+        outline: 2px solid #007aff;
+        outline-offset: 2px;
+    }
+
+    .upload-zone,
+    .screenshot-add-box {
+        min-height: 100px;
+    }
+
+    /* ========================================================
+       NEW: UPLOAD METHOD TABS, FETCH BUTTON, STATUS, INFO CARD
+       ======================================================== */
+
+    .mode-tabs {
+        display: flex;
+        gap: 4px;
+        padding: 4px;
+        background: #f2f2f7;
+        border-radius: 12px;
+    }
+
+    .mode-tab {
+        flex: 1;
+        min-height: 44px;
+        padding: 10px 8px;
+        border: none;
+        border-radius: 9px;
+        background: transparent;
+        color: #636366;
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        touch-action: manipulation;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    }
+
+    .mode-tab.active {
+        background: #ffffff;
+        color: #007aff;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    }
+
+    .mode-tab:focus-visible {
+        outline: 2px solid #007aff;
+        outline-offset: 2px;
+    }
+
+    .btn-secondary {
+        width: 100%;
+        min-height: 44px;
+        padding: 12px 16px;
+        margin-top: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: inherit;
+        color: #007aff;
+        background: rgba(0, 122, 255, 0.10);
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        touch-action: manipulation;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition: background 0.2s, opacity 0.2s;
+    }
+
+    .btn-secondary:active {
+        background: rgba(0, 122, 255, 0.20);
+    }
+
+    .btn-secondary:disabled {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    .btn-secondary:focus-visible {
+        outline: 2px solid #007aff;
+        outline-offset: 2px;
+    }
+
+    .status-line {
+        display: none;
+        margin-top: 12px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        font-size: 13.5px;
+        line-height: 1.45;
+        align-items: flex-start;
+        gap: 8px;
+        background: #f2f2f7;
+        color: #3a3a3c;
+        overflow-wrap: anywhere;
+    }
+
+    .status-line.show {
+        display: flex;
+    }
+
+    .status-line.loading {
+        background: #e8f2ff;
+        color: #0a4ea3;
+    }
+
+    .status-line.success {
+        background: #e9f9ee;
+        color: #1b7a3a;
+    }
+
+    .status-line.error {
+        background: #ffecea;
+        color: #c4271c;
+    }
+
+    .status-line i {
+        margin-top: 2px;
+        flex-shrink: 0;
+    }
+
+    .info-card {
+        display: none;
+        margin-top: 14px;
+        padding: 12px 14px;
+        border: 1px solid #e5e5ea;
+        border-radius: 12px;
+        background: #f8f8fa;
+    }
+
+    .info-card.show {
+        display: block;
+    }
+
+    .info-card-head {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 10px;
+    }
+
+    .info-card-head img {
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+        object-fit: cover;
+        border: 1px solid #e5e5ea;
+        background: #ffffff;
+        flex-shrink: 0;
+    }
+
+    .info-card-head .info-card-title {
+        font-size: 15px;
+        font-weight: 600;
+        word-break: break-word;
+        min-width: 0;
+    }
+
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 6px 0;
+        border-top: 1px solid #ececf0;
+        font-size: 13.5px;
+    }
+
+    .info-row .info-label {
+        color: #8e8e93;
+        flex-shrink: 0;
+    }
+
+    .info-row .info-value {
+        text-align: right;
+        font-weight: 500;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .form-hint {
+        font-size: 12.5px;
+        color: #8e8e93;
+        margin-top: 4px;
+        line-height: 1.4;
+    }
+
+    .method-note {
+        font-size: 13px;
+        color: #8e8e93;
+        margin: -6px 0 14px;
+        line-height: 1.45;
+    }
 </style>
 </head>
-<body data-theme="default" data-dark="false">
-<div id="app"><div id="toast"></div><div id="main"><div id="view" data-v="landing"><div class="page landing" id="landing">
-<header class="hero lhero">
-<div class="logo"><img src="favicon.png" alt="Math476m9 logo" width="76" height="76"></div>
-<h1>Math476m9 – Fun Math Challenge &amp; Brain Training Game</h1>
-<p>Practice addition, subtraction, multiplication and division with Math476m9. Enjoy fun math challenges, improve your mental math skills, complete daily challenges, earn virtual coins and build your daily streak.</p>
-<div class="lbtns"><a class="btn w" href="#login" data-a="go" data-v="login">Log In</a><a class="btn o" href="#signup" data-a="go" data-v="signup">Create Account</a></div>
+
+<body>
+
+<header class="page-header" role="banner">
+    <button class="header-back" aria-label="Go back" type="button">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+
+    <span class="header-title">Upload App</span>
+    <span class="header-spacer"></span>
 </header>
-<section aria-labelledby="l-features">
-<h2 id="l-features">Game Features</h2>
-<p class="lead">Everything you need for quick, rewarding mental math practice, all in one game that runs in your browser.</p>
-<div class="lgrid">
-<article class="card"><h3>Addition Practice</h3><p>Warm up with quick addition questions that start with small numbers and grow to three-digit sums. Regular practice builds speed and confidence with everyday calculations.</p></article>
-<article class="card"><h3>Subtraction Practice</h3><p>Work through subtraction problems at your own level, from simple differences to larger numbers. Hints help you learn helpful tricks such as taking away the tens first.</p></article>
-<article class="card"><h3>Multiplication Practice</h3><p>Strengthen your times tables and move on to bigger products. Each question has four answer choices and a timer, so you learn to recall facts fast.</p></article>
-<article class="card"><h3>Division Practice</h3><p>Practice division with whole-number answers and learn to connect it with multiplication. Choose a difficulty that fits you and step up as you improve.</p></article>
-<article class="card"><h3>Mixed Math Challenge</h3><p>Combine addition, subtraction, multiplication and division in one game. It is a great way to keep your mind flexible and test everything you have learned.</p></article>
-<article class="card"><h3>Daily Challenge</h3><p>Take on a fresh Mixed Math challenge with ten questions and earn bonus coins once per day. Playing every day also builds your daily streak.</p></article>
-<article class="card"><h3>Coins and Rewards</h3><p>Earn virtual coins for correct answers, finished games, answer streaks and perfect scores. Spend them in the Coin Shop on boosters and upgrades. Coins have no cash value.</p></article>
-<article class="card"><h3>Achievements and Statistics</h3><p>Unlock achievements as you play and follow your progress with statistics, game history and coin history. See your accuracy, best score and longest streaks at a glance.</p></article>
-<article class="card"><h3>Themes and Avatars</h3><p>Make the game your own with color themes, avatars and profile frames. Switch between light and dark appearance whenever you like.</p></article>
-</div>
-</section>
-<section aria-labelledby="l-how">
-<h2 id="l-how">How to Play</h2>
-<p class="lead">You can start your first game in a minute.</p>
-<ol class="steps">
-<li class="card"><div><h3>Create an account or log in</h3><p>Sign up with your email, or continue with Google, to save your progress.</p></div></li>
-<li class="card"><div><h3>Choose a math operation</h3><p>Pick addition, subtraction, multiplication, division or Mixed Math.</p></div></li>
-<li class="card"><div><h3>Select your difficulty and game length</h3><p>Choose Easy, Medium, Hard or Expert, and a game of 10, 20 or 30 questions.</p></div></li>
-<li class="card"><div><h3>Answer before time runs out</h3><p>Pick the right answer from four choices before the timer ends. You have eight lives per game.</p></div></li>
-<li class="card"><div><h3>Earn coins and unlock rewards</h3><p>Collect coins, build streaks and unlock themes, avatars, frames and achievements.</p></div></li>
-</ol>
-</section>
-<section class="hero lcta" aria-labelledby="l-cta">
-<h2 id="l-cta">Ready to Start Playing?</h2>
-<p>Join Math476m9 today, sharpen your mental math skills and see how far your daily streak can go.</p>
-<div class="lbtns"><a class="btn w" href="#login" data-a="go" data-v="login">Start Playing</a><a class="btn o" href="#signup" data-a="go" data-v="signup">Create Account</a></div>
-</section>
-<footer class="lfoot">
-<nav aria-label="Footer navigation"><a href="/" data-a="go" data-v="landing">Home</a><a href="#login" data-a="go" data-v="login">Log In</a><a href="#signup" data-a="go" data-v="signup">Create Account</a><a href="#about" data-a="about" data-v="landing">About</a><a href="#privacy" data-a="privacy" data-v="landing">Privacy Policy</a></nav>
-<p class="note">&copy; Math476m9. Solve. Earn. Shine.</p>
-</footer>
-<noscript><p class="t2 c">Math476m9 needs JavaScript to log in and play. Please enable JavaScript in your browser.</p></noscript>
-</div></div><aside id="adbar" aria-label="Advertisement" hidden><div id="adslot"></div></aside></div>
-<nav id="nav" aria-label="Main navigation" style="display:none"></nav><div id="modal"></div></div>
+
+<div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+<main class="app-container" role="main">
+
+    <!-- ===================== NEW: UPLOAD METHOD ===================== -->
+    <section class="form-section" aria-label="Upload Method">
+        <h2 class="section-title">Upload Method</h2>
+
+        <div class="mode-tabs" role="tablist" aria-label="Upload method">
+            <button class="mode-tab active" id="tabApk" type="button" role="tab" aria-selected="true" aria-controls="panelApk">
+                <i class="fab fa-android"></i> APK Upload
+            </button>
+            <button class="mode-tab" id="tabPlay" type="button" role="tab" aria-selected="false" aria-controls="panelPlay">
+                <i class="fab fa-google-play"></i> Play Store Link
+            </button>
+        </div>
+    </section>
+
+    <!-- ===================== NEW: APK PANEL ===================== -->
+    <section class="form-section" id="panelApk" role="tabpanel" aria-label="APK Upload">
+        <h2 class="section-title">App File</h2>
+        <p class="method-note">Only Android .apk files are accepted. App details are read automatically after you select the file.</p>
+
+        <div class="upload-zone" id="fileZone">
+            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+            <div class="upload-title">Upload APK File</div>
+            <div class="upload-sub">Select an Android .apk file</div>
+            <input type="file" id="fileInput" accept=".apk,application/vnd.android.package-archive" aria-label="Select APK file" />
+        </div>
+
+        <div class="file-preview-wrap" id="filePreviewWrap">
+            <div class="file-preview-icon">
+                <i class="fab fa-android"></i>
+            </div>
+            <div class="file-preview-info">
+                <span class="file-name" id="filePreviewName">app.apk</span>
+                <span class="file-size" id="filePreviewSize">—</span>
+            </div>
+            <button class="file-replace-btn" id="fileReplaceBtn" type="button">Replace</button>
+        </div>
+
+        <div class="status-line" id="apkStatus" role="status"></div>
+        <div class="info-card" id="apkInfoCard" aria-label="Extracted APK information"></div>
+    </section>
+
+    <!-- ===================== NEW: PLAY STORE PANEL ===================== -->
+    <section class="form-section hidden" id="panelPlay" role="tabpanel" aria-label="Play Store Link">
+        <h2 class="section-title">Google Play Store</h2>
+        <p class="method-note">Enter a Play Store URL or a package name, then fetch the app information. You can edit everything afterwards.</p>
+
+        <div class="form-group" id="group-playInput">
+            <label class="form-label" for="playInput">
+                Play Store URL or Package Name <span class="required-ast">*</span>
+            </label>
+            <input class="form-input" id="playInput" type="text" inputmode="url" placeholder="https://play.google.com/store/apps/details?id=com.example.app" maxlength="300" autocomplete="off" autocapitalize="off" spellcheck="false" />
+            <div class="validation-msg" id="val-playInput">
+                <i class="fas fa-exclamation-circle"></i> Enter a valid Google Play URL or package name.
+            </div>
+        </div>
+
+        <button class="btn-secondary" id="fetchPlayBtn" type="button" disabled>
+            <i class="fas fa-download"></i> Fetch App Information
+        </button>
+
+        <div class="status-line" id="playStatus" role="status"></div>
+        <div class="info-card" id="playInfoCard" aria-label="Fetched Play Store information"></div>
+
+        <div class="form-group" id="group-averageRating" style="margin-top:18px;">
+            <label class="form-label" for="averageRating">Average Rating</label>
+            <input class="form-input" id="averageRating" type="number" inputmode="decimal" min="0" max="5" step="0.1" placeholder="e.g. 4.5" />
+            <div class="form-hint">Numeric value from 0 to 5 (not the 1–5 star count array). Filled automatically when available.</div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label" for="playDataSize">App Data Size</label>
+            <input class="form-input" id="playDataSize" type="text" placeholder="e.g. 45.2 MB" maxlength="30" autocomplete="off" />
+            <div class="form-hint" id="playDataSizeHint">Filled automatically when Google Play provides it. Otherwise enter it manually (optional).</div>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <section class="form-section" aria-label="App Information">
+        <h2 class="section-title">App Information</h2>
+
+        <div class="form-group" id="group-appName">
+            <label class="form-label" for="appName">
+                App Name <span class="required-ast">*</span>
+            </label>
+            <input class="form-input" id="appName" type="text" placeholder="Enter app name" maxlength="120" autocomplete="off" />
+            <div class="validation-msg" id="val-appName">
+                <i class="fas fa-exclamation-circle"></i> App name is required.
+            </div>
+        </div>
+
+        <div class="form-group" id="group-package">
+            <label class="form-label" for="packageName">
+                Package Name <span class="required-ast">*</span>
+            </label>
+            <input class="form-input" id="packageName" type="text" placeholder="com.example.app" maxlength="120" autocomplete="off" />
+            <div class="validation-msg" id="val-package">
+                <i class="fas fa-exclamation-circle"></i> Package name is required.
+            </div>
+        </div>
+
+        <div class="form-group" id="group-category">
+            <label class="form-label" for="category">
+                Category <span class="required-ast">*</span>
+            </label>
+            <input class="form-input" id="category" type="text" placeholder="Enter category" maxlength="80" autocomplete="off" />
+            <div class="validation-msg" id="val-category">
+                <i class="fas fa-exclamation-circle"></i> Category is required.
+            </div>
+        </div>
+
+        <!-- NEW FILTER FIELD -->
+        <div class="form-group">
+            <label class="form-label" for="filter">Filter</label>
+            <input
+                class="form-input"
+                id="filter"
+                type="text"
+                placeholder="Enter filter"
+                autocomplete="off"
+            />
+        </div>
+
+        <div class="form-group">
+            <label class="form-label" for="tags">Tags</label>
+            <input class="form-input" id="tags" type="text" placeholder="Enter tags (comma separated)" maxlength="200" autocomplete="off" />
+        </div>
+
+        <div class="form-group" id="group-description">
+            <label class="form-label" for="description">
+                Description <span class="required-ast">*</span>
+            </label>
+            <textarea class="form-textarea" id="description" rows="4" placeholder="Enter app description"></textarea>
+            <div class="validation-msg" id="val-description">
+                <i class="fas fa-exclamation-circle"></i> Description is required.
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label" for="permissions">Permissions</label>
+            <textarea class="form-textarea" id="permissions" rows="3" placeholder="Enter permissions (comma separated)"></textarea>
+        </div>
+
+        <div class="form-group" id="group-os">
+            <label class="form-label" for="requiredOs">
+                Required OS <span class="required-ast">*</span>
+            </label>
+            <input class="form-input" id="requiredOs" type="text" placeholder="e.g. Android 8.0 or later" maxlength="100" autocomplete="off" />
+            <div class="validation-msg" id="val-os">
+                <i class="fas fa-exclamation-circle"></i> Required OS is required.
+            </div>
+        </div>
+
+        <div class="form-group" id="group-version">
+            <label class="form-label" for="version">
+                Version <span class="required-ast">*</span>
+            </label>
+            <input class="form-input" id="version" type="text" placeholder="e.g. 1.0.0" maxlength="30" autocomplete="off" />
+            <div class="validation-msg" id="val-version">
+                <i class="fas fa-exclamation-circle"></i> Version is required.
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label" for="developer">Developer</label>
+            <input class="form-input" id="developer" type="text" placeholder="Enter developer name" maxlength="120" autocomplete="off" />
+        </div>
+
+        <div class="form-group">
+            <label class="form-label" for="releaseNotes">Release Notes</label>
+            <textarea class="form-textarea" id="releaseNotes" rows="4" placeholder="Enter release notes"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label" for="dataSafety">Data Safety</label>
+            <textarea class="form-textarea" id="dataSafety" name="dataSafety" rows="5" maxlength="2000" placeholder="Describe the app's data safety, data collection, data sharing, encryption, and data deletion policies."></textarea>
+        </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <section class="form-section" aria-label="App Logo Upload">
+        <h2 class="section-title">App Logo</h2>
+
+        <div class="upload-zone" id="logoZone">
+            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+            <div class="upload-title">Upload App Logo</div>
+            <div class="upload-sub">Select image file</div>
+            <input type="file" id="logoInput" accept="image/*" aria-label="Select app logo" />
+        </div>
+
+        <div class="logo-preview-wrap" id="logoPreviewWrap">
+            <img class="logo-preview-img" id="logoPreviewImg" src="#" alt="App logo preview" />
+            <div class="logo-preview-info">
+                <span class="file-name" id="logoFileName">logo.png</span>
+                <span class="file-size" id="logoFileSize">—</span>
+            </div>
+            <button class="logo-replace-btn" id="logoReplaceBtn" type="button">Replace</button>
+        </div>
+    </section>
+
+    <section class="form-section" aria-label="Screenshots Upload">
+        <h2 class="section-title">Screenshots</h2>
+
+        <div class="upload-zone" id="screenshotZone">
+            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+            <div class="upload-title">Upload Screenshots</div>
+            <div class="upload-sub">Select one or more images</div>
+            <input type="file" id="screenshotInput" accept="image/*" multiple aria-label="Select screenshots" />
+        </div>
+
+        <div class="screenshots-grid" id="screenshotsGrid"></div>
+    </section>
+
+    <div class="bottom-action">
+        <button class="btn-primary" id="uploadBtn" type="button" disabled>
+            <i class="fas fa-cloud-upload-alt" style="font-size:18px;"></i>
+            Upload App
+        </button>
+    </div>
+
+</main>
+
+<script type="importmap">
+{
+    "imports": {
+        "firebase/app": "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js",
+        "firebase/analytics": "https://www.gstatic.com/firebasejs/12.17.1/firebase-analytics.js",
+        "firebase/firestore": "https://www.gstatic.com/firebasejs/12.17.1/firebase-firestore.js",
+        "firebase/auth": "https://www.gstatic.com/firebasejs/12.17.1/firebase-auth.js",
+        "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2"
+    }
+}
+</script>
+
 <script type="module">
-import { auth } from './firebase.js';
-import { onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, GoogleAuthProvider, sendPasswordResetEmail, signOut, createUserWithEmailAndPassword } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
-(()=>{'use strict';
-/* ===== Utilities ===== */
-const $=s=>document.querySelector(s);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
-const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
-const fmt=t=>new Date(t).toLocaleString([],{dateStyle:'medium',timeStyle:'short'});
-const tb=h=>h.replace(/<button(?![^>]*\btype=)/g,'<button type="button"');
-/* Public landing page markup is served in the initial HTML (for search engines); capture it once so the router can show it again */
-const LANDING_HTML=$('#view').innerHTML;
-/* ===== UID-based Storage System ===== */
-/* IMPORTANT: LocalStorage keys keep the original "moon_math_data_" and "mm_" prefixes
-   to preserve compatibility with existing users' saved data. Do NOT rename these. */
-const getStorageKey=uid=>`moon_math_data_${uid}`;
-const DAILY_HIDE_MS=24*60*60*1000;
-const getDefaultUserData=()=>({
-  version:1,
-  id:'', username:'', email:'',
-  coins:0, earned:0, spent:0, masterCoin:0,
-  games:0, correct:0, wrong:0, totalScore:0, best:0, maxStreak:0,
-  history:[], tx:[],
-  themes:['default'], avatars:['default'], frames:['none'],
-  theme:'default', avatar:'default', frame:'none',
-  ach:{}, flags:{},
-  dailyDone:null,
-  dailyHideUntil:0,
-  daily:{last:null,count:0,days:[]},
-  settings:{sound:true,dark:false,diff:'easy',time:20,vibe:true}
-});
-function _migrateIfNeeded(uid,email){
-  try{
-    const newKey=getStorageKey(uid);
-    if(localStorage.getItem(newKey))return null;
-    const oldUidKey='mm_data_'+uid;
-    const oldUidRaw=localStorage.getItem(oldUidKey);
-    let merged={};
-    if(oldUidRaw){try{const o=JSON.parse(oldUidRaw);if(o&&typeof o==='object')merged=o}catch(e){}}
-    if(Object.keys(merged).length===0&&email){
-      try{
-        const accounts=JSON.parse(localStorage.getItem('mm_accounts')||'{}');
-        const acc=accounts[(email||'').toLowerCase()];
-        if(acc&&acc.id){
-          const raw=localStorage.getItem('mm_data_'+acc.id);
-          if(raw){const o=JSON.parse(raw);if(o&&typeof o==='object'){merged=o;if(!merged.username)merged.username=acc.username}}
-        }
-      }catch(e){}
-    }
-    let legacyMC=null;
-    try{const raw=localStorage.getItem('master_coin');if(raw!==null){const n=Number(raw);if(Number.isSafeInteger(n)&&n>=0)legacyMC=n}}catch(e){}
-    if(Object.keys(merged).length>0||legacyMC!==null){
-      if(legacyMC!==null&&!Number.isFinite(merged.masterCoin))merged.masterCoin=legacyMC;
-      return merged;
-    }
-  }catch(e){console.warn('[Storage] migrate error',e&&e.message)}
-  return null;
-}
-function loadUserData(uid){
-  if(!uid)return getDefaultUserData();
-  try{
-    const d=getDefaultUserData();
-    const raw=localStorage.getItem(getStorageKey(uid));
-    let stored=null;
-    if(raw){try{const p=JSON.parse(raw);if(p&&typeof p==='object')stored=p}catch(e){console.warn('[Storage] corrupt JSON for',uid)}}
-    if(!stored){const migrated=_migrateIfNeeded(uid,'');if(migrated&&typeof migrated==='object')stored=migrated}
-    if(!stored)return d;
-    const out={...d,...stored,
-      settings:{...d.settings,...(stored.settings||{})},
-      daily:{...d.daily,...(stored.daily||{})},
-      ach:{...(stored.ach||{})},
-      flags:{...(stored.flags||{})}
+
+    // ============================================================
+    // FIREBASE IMPORTS
+    // ============================================================
+
+    import { initializeApp } from "firebase/app";
+
+    import {
+        getAnalytics,
+        isSupported
+    } from "firebase/analytics";
+
+    import {
+        getFirestore,
+        doc,
+        runTransaction
+    } from "firebase/firestore";
+
+    import {
+        getAuth,
+        onAuthStateChanged
+    } from "firebase/auth";
+
+    import { createClient } from "@supabase/supabase-js";
+
+
+    // ============================================================
+    // FIREBASE CONFIGURATION
+    // ============================================================
+
+    const firebaseConfig = {
+        apiKey: "AIzaSyDX4L1S3pZtFAoY28HDhCwv8Jp0BMrddb4",
+        authDomain: "app-deta-9107e.firebaseapp.com",
+        projectId: "app-deta-9107e",
+        messagingSenderId: "296341180391",
+        appId: "1:296341180391:web:53d645aa7354bda9eb3742",
+        measurementId: "G-YWPWVDGKK3"
     };
-    for(const k of['history','tx','themes','avatars','frames'])if(!Array.isArray(out[k]))out[k]=d[k];
-    for(const k of['coins','earned','spent','masterCoin','games','correct','wrong','totalScore','best','maxStreak'])if(!Number.isFinite(out[k]))out[k]=0;
-    if(!Number.isSafeInteger(out.masterCoin)||out.masterCoin<0)out.masterCoin=0;
-    if(!Number.isFinite(out.dailyHideUntil)||out.dailyHideUntil<0)out.dailyHideUntil=0;
-    if(!Array.isArray(out.daily.days))out.daily.days=[];
-    out.id=uid;
-    return out;
-  }catch(e){console.warn('[Storage] load failed',e&&e.message);return getDefaultUserData()}
-}
-function saveUserData(uid,data){if(!uid||!data)return false;try{localStorage.setItem(getStorageKey(uid),JSON.stringify(data));return true}catch(e){console.warn('[Storage] save failed',e&&e.message);return false}}
-function updateUserData(uid,patch){if(!uid||!patch)return null;const cur=loadUserData(uid);const next={...cur,...patch};saveUserData(uid,next);return next}
-function getMasterCoin(uid){if(!uid)return 0;const v=loadUserData(uid).masterCoin;return Number.isSafeInteger(v)&&v>=0?v:0}
-function setMasterCoin(uid,value){if(!uid)return false;if(typeof value!=='number'||!Number.isSafeInteger(value)||value<0)return false;const cur=loadUserData(uid);cur.masterCoin=value;return saveUserData(uid,cur)}
-function updateMasterCoinUI(){const el=$('#mc-value');if(el&&S)el.textContent=getMasterCoin(S.id).toLocaleString()}
-function acceptBackendMcoin(data){if(!data||data.success!==true)return false;const m=data.mcoin;if(typeof m!=='number'||!Number.isSafeInteger(m)||m<0)return false;if(!S||!S.id)return false;if(!setMasterCoin(S.id,m))return false;S.masterCoin=m;return true}
-/* ===== Icons ===== */
-const IC={home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',play:'<polygon points="6 4 20 12 6 20"/>',
-shop:'<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/>',
-user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',back:'<path d="M15 18l-6-6 6-6"/>',
-gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
-trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H3v2a4 4 0 0 0 4 4M17 6h4v2a4 4 0 0 1-4 4"/>',
-list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
-bulb:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/>',
-clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-skip:'<polygon points="5 4 15 12 5 20"/><path d="M19 5v14"/>',
-out:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
-moon:'<path d="M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10z"/>',
-shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
-info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>'};
-const ic=(n,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[n]}</svg>`;
-const coinI=(s=18)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#F4BE52"/><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/><path d="M8 16V8l4 5 4-5v8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const logo=()=>`<div class="logo"><img src="favicon.png" alt="Math476m9 logo"></div>`;
-/* ===== Catalog ===== */
-const THEMES={default:{n:'Default',c:0,g:['#7562E8','#6B8DFF']},ocean:{n:'Ocean',c:500,g:['#1D9BC9','#38C6D9']},sunset:{n:'Sunset',c:1000,g:['#F2785C','#F5A25D']},galaxy:{n:'Galaxy',c:2500,g:['#5B3FD1','#B04FE0']},neon:{n:'Neon',c:5000,g:['#10C98F','#2D7CFF']}};
-const AVATARS={default:{n:'Default Avatar',c:0,g:['#7562E8','#6B8DFF'],s:'<circle cx="12" cy="9" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'},
-cool:{n:'Cool Avatar',c:300,g:['#36B889','#6BD6C0'],s:'<path d="M3 9h18M5 9v3a3 3 0 0 0 6 0V9M13 9v3a3 3 0 0 0 6 0V9M8 18c3 2 5 2 8 0"/>'},
-pro:{n:'Pro Avatar',c:800,g:['#F4BE52','#F2785C'],s:'<polygon points="12 3 14.8 9 21 9.8 16.5 14.2 17.6 20.5 12 17.5 6.4 20.5 7.5 14.2 3 9.8 9.2 9"/>'},
-galaxy:{n:'Galaxy Avatar',c:2000,g:['#3B2A9E','#B04FE0'],s:IC.moon+'<path d="M17 4v3M15.5 5.5h3"/>'}};
-const FRAMES={none:{n:'No Frame',c:0,b:'transparent'},gold:{n:'Gold Frame',c:400,b:'#F4BE52'},rainbow:{n:'Rainbow Frame',c:900,b:'conic-gradient(#F16F75,#F4BE52,#36B889,#6B8DFF,#7562E8,#F16F75)'},neon:{n:'Neon Frame',c:1500,b:'#18F0B0'}};
-const CAT={themes:THEMES,avatars:AVATARS,frames:FRAMES},KEY={themes:'theme',avatars:'avatar',frames:'frame'},OWN={themes:'themes',avatars:'avatars',frames:'frames'};
-const COST={hint:50,skip:30,time:40,revive:100};
-const CATN={add:'Addition',sub:'Subtraction',mul:'Multiplication',div:'Division',mixed:'Mixed Math'};
-const DIFFN={easy:'Easy',medium:'Medium',hard:'Hard',expert:'Expert'};
-const ACH=[
-{id:'first',n:'First Game',d:'Complete your first game.',ok:s=>s.games>=1},
-{id:'beg',n:'Math Beginner',d:'Complete 10 games.',ok:s=>s.games>=10},
-{id:'exp',n:'Math Expert',d:'Complete 100 games.',ok:s=>s.games>=100},
-{id:'perf',n:'Perfect Score',d:'Answer every question correctly in a game.',ok:s=>!!s.flags.perfect},
-{id:'speed',n:'Speed Master',d:'Finish 10+ questions at 80%+ accuracy, averaging under 40% of the time limit.',ok:s=>!!s.flags.speed},
-{id:'streak',n:'Streak Master',d:'Get 10 correct answers in a row.',ok:s=>s.maxStreak>=10},
-{id:'coll',n:'Coin Collector',d:'Earn 1,000 total coins.',ok:s=>s.earned>=1000},
-{id:'gal',n:'Galaxy Player',d:'Unlock the Galaxy Theme.',ok:s=>s.themes.includes('galaxy')}];
-/* ===== State ===== */
-let S=null,G=null,view='login',lastView='',busy=false,pending=false,loginFlow=false,email=null,shopTab='themes',cfg={cat:'add',diff:'easy',n:10},ac=null,againBusy=false,dailyTid=null,privFrom='login',aboutFrom='profile',booted=false;
-const defaults=getDefaultUserData;
-const save=()=>{if(S&&S.id)saveUserData(S.id,S)};
-function loadUser(u){
-  const fresh=!localStorage.getItem(getStorageKey(u.uid));
-  const data=loadUserData(u.uid);
-  data.id=u.uid;data.email=u.email||'';
-  if(!data.username)data.username=u.displayName||(u.email||'Player').split('@')[0];
-  if(fresh)data.coins+=100,data.earned+=100,data.tx.unshift({t:'Welcome Bonus',type:'bonus',n:100,d:Date.now()});
-  S=data;email=S.email;applyTheme();saveUserData(u.uid,S);
-}
-function applyTheme(){document.body.dataset.theme=S?S.theme:'default';document.body.dataset.dark=S?String(S.settings.dark):'false'}
-/* ===== Daily Challenge 24-hour hide (timestamp based, independent of completion/rewards) ===== */
-/* S.dailyHideUntil = dailyStartTime + 24h (ms since epoch). Hidden while now < dailyHideUntil.
-   An impossible value (more than 24h ahead, e.g. after a clock change) is treated as expired so the card can never get stuck. */
-function dailyHidden(){if(!S)return false;const u=S.dailyHideUntil,n=Date.now();return Number.isFinite(u)&&u>n&&u-n<=DAILY_HIDE_MS}
-function startDaily(){if(dailyHidden()){render();return}
-  const startTime=Date.now();S.dailyHideUntil=startTime+DAILY_HIDE_MS;save();startGame(true)}
-/* Re-render Home automatically when the hide period ends */
-function scheduleDailyRefresh(){if(dailyTid){clearTimeout(dailyTid);dailyTid=null}
-  if(view!=='home'||!dailyHidden())return;
-  const wait=Math.min(Math.max(S.dailyHideUntil-Date.now(),0)+250,2147483647);
-  dailyTid=setTimeout(()=>{dailyTid=null;if(view==='home'&&S)render()},wait)}
-/* ===== Toast / Modal / FX ===== */
-const T=(m,k='')=>{const e=document.createElement('div');e.className='tt '+k;e.textContent=m;$('#toast').appendChild(e);setTimeout(()=>e.remove(),2600)};
-const M={sticky:false,show(h,sticky){M.sticky=!!sticky;$('#modal').innerHTML=`<div class="mbox">${tb(h)}</div>`;$('#modal').classList.add('show')},hide(){$('#modal').classList.remove('show')}};
-const confirmM=(t,p,a,d='')=>M.show(`<h2>${t}</h2><p>${p}</p><div class="grid2" style="margin-top:14px"><button class="btn ghost sm" data-a="mhide">Cancel</button><button class="btn red sm" data-a="${a}" ${d}>Confirm</button></div>`);
-function floatTxt(t){const e=document.createElement('div');e.className='fl';e.textContent=t;e.style.left='50%';e.style.top='42%';document.body.appendChild(e);setTimeout(()=>e.remove(),1000)}
-function confetti(){const cs=['#7562E8','#F4BE52','#36B889','#F16F75','#6B8DFF'];for(let i=0;i<36;i++){const e=document.createElement('i');e.className='cf';e.style.left=rnd(0,100)+'vw';e.style.background=cs[i%5];e.style.animationDelay=Math.random()*.6+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),3000)}}
-const beep=(f,d=.12)=>{if(!S||!S.settings.sound)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.value=.05;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}};
-const vib=n=>{if(S&&S.settings.vibe&&navigator.vibrate)navigator.vibrate(n)};
-/* ===== Coin Manager ===== */
-const hud=()=>document.querySelectorAll('.cbal').forEach(e=>e.textContent=S.coins.toLocaleString());
-const Coins={add(n,t,type='reward'){S.coins+=n;S.earned+=n;if(G&&!G.done)G.coins+=n;else if(G)G.coins+=n;S.tx.unshift({t,type,n,d:Date.now()});if(S.tx.length>300)S.tx.length=300;save();hud();if(n>=5)floatTxt('+'+n)},
-spend(n,t,type='purchase'){if(S.coins<n)return false;S.coins-=n;S.spent+=n;S.tx.unshift({t,type,n:-n,d:Date.now()});if(S.tx.length>300)S.tx.length=300;save();hud();return true}};
-function noCoins(){M.show(`<h2>Not enough coins</h2><p>You have ${S.coins} coins. Earn more by playing, or visit the shop.${G&&!G.done?' Opening the shop ends your current game.':''}</p><div class="grid2" style="margin-top:14px"><button class="btn ghost sm" data-a="mhide">Close</button><button class="btn sm" data-a="toshop">Open Shop</button></div>`)}
-/* ===== Achievements / Streak ===== */
-function checkAch(){for(const a of ACH)if(!S.ach[a.id]&&a.ok(S)){S.ach[a.id]=Date.now();T('Achievement unlocked: '+a.n,'good');beep(880,.2)}save()}
-function bumpStreak(){const t=new Date(),td=ymd(t),y=new Date(t);y.setDate(y.getDate()-1);const d=S.daily;if(d.last===td)return;d.count=d.last===ymd(y)?d.count+1:1;d.last=td;d.days.push(td);d.days=d.days.slice(-30)}
-const curStreak=()=>{const d=S.daily,t=new Date(),y=new Date(t);y.setDate(y.getDate()-1);return(d.last===ymd(t)||d.last===ymd(y))?d.count:0};
-/* ===== Question Generator ===== */
-const RG={easy:[1,10],medium:[10,60],hard:[50,200],expert:[100,900]},MG={easy:[2,9],medium:[3,15],hard:[6,25],expert:[12,60]};
-function genQ(cat,diff){if(cat==='mixed')cat=['add','sub','mul','div'][rnd(0,3)];
-const[lo,hi]=RG[diff],[ml,mh]=MG[diff];let a,b,q,ans,h,t;
-if(cat==='add'){a=rnd(lo,hi);b=rnd(lo,hi);ans=a+b;q=`${a} + ${b}`;t=b-b%10;h=t?`Add the tens first: ${a} + ${t} = ${a+t}, then add the remaining ${b%10}.`:`Count up ${b} from ${a} in small steps.`}
-else if(cat==='sub'){a=rnd(lo,hi);b=rnd(lo,hi);if(b>a)[a,b]=[b,a];ans=a-b;q=`${a} − ${b}`;t=b-b%10;h=t?`Subtract the tens first: ${a} − ${t} = ${a-t}, then subtract the remaining ${b%10}.`:`Count down ${b} from ${a} in small steps.`}
-else if(cat==='mul'){a=rnd(ml,mh);b=rnd(ml,mh);ans=a*b;q=`${a} × ${b}`;t=b-b%10;
-h=t&&b%10?`Calculate ${a} × ${t} = ${a*t} first, then add ${a} × ${b%10}.`:t?`Multiply ${a} by ${b/10}, then multiply the result by 10.`:`Try ${a} × ${b-1} = ${a*(b-1)}, then add ${a} once more.`}
-else{b=rnd(2,Math.min(mh,15));const k=rnd(ml,mh);a=b*k;ans=k;q=`${a} ÷ ${b}`;h=`Think: ${b} × ? = ${a}. Start with ${b} × 10 = ${b*10} and adjust.`}
-const set=new Set([ans]);while(set.size<4){const d=rnd(1,Math.max(5,Math.round(ans*.1))),c=ans+(Math.random()<.5?-d:d);if(c>=0)set.add(c)}
-return{q,ans,h,o:shuffle([...set])}}
-/* ===== Game Engine ===== */
-function startGame(daily){const c=daily?{cat:'mixed',diff:'medium',n:10}:{...cfg};
-G={...c,daily:!!daily,i:0,score:0,ok:0,bad:0,skip:0,streak:0,maxS:0,lives:8,revived:false,coins:0,b5:false,b10:false,timeSum:0,start:Date.now(),done:false,tid:null,res:null,
-qs:Array.from({length:c.n},()=>genQ(c.cat,c.diff))};view='game';loadQ()}
-function loadQ(){const g=G;g.locked=false;g.sel=null;g.hint=null;g.extra=false;g.skipped=false;g.lim=S.settings.time;g.t=g.lim;paintGame();startTimer()}
-function stopT(){if(G&&G.tid){clearInterval(G.tid);G.tid=null}}
-function startTimer(){stopT();const g=G;g.tid=setInterval(()=>{if(G!==g||g.locked||g.done){clearInterval(g.tid);return}g.t--;updTimer();if(g.t<=0)answer(-1)},1000)}
-function updTimer(){const g=G,a=$('#tm'),b=$('#tbar');if(a)a.textContent=Math.max(0,g.t)+'s';if(b)b.style.width=Math.max(0,g.t/g.lim*100)+'%'}
-function answer(idx){const g=G;if(!g||g.locked||g.done)return;g.locked=true;stopT();const q=g.qs[g.i];g.timeSum+=Math.max(0,g.lim-Math.max(0,g.t));g.sel=idx;
-if(idx>=0&&q.o[idx]===q.ans){g.ok++;g.streak++;g.maxS=Math.max(g.maxS,g.streak);g.score+=10+Math.floor(5*Math.max(0,g.t)/g.lim);Coins.add(5,'Correct Answer');beep(660);vib(30);
-if(g.streak>=5&&!g.b5){g.b5=true;Coins.add(15,'5-Answer Streak Bonus','bonus');T('Streak bonus +15 coins','good')}
-if(g.streak>=10&&!g.b10){g.b10=true;Coins.add(30,'10-Answer Streak Bonus','bonus');T('Streak bonus +30 coins','good')}
-S.maxStreak=Math.max(S.maxStreak,g.maxS)}
-else{g.bad++;g.streak=0;g.lives--;beep(200,.25);vib(120)}
-paintGame();setTimeout(()=>{if(G===g)nextQ()},1100)}
-function nextQ(){const g=G;if(g.lives<=0){if(g.revived){finish(false)}else M.show(`<h2>Out of lives</h2><p>Revive for ${COST.revive} coins to continue with one life. One revive per game.</p><div class="grid2" style="margin-top:14px"><button class="btn ghost sm" data-a="endgame">End Game</button><button class="btn sm" data-a="revive">Revive (${COST.revive})</button></div>`,true);return}
-if(g.i>=g.n-1){finish(true);return}g.i++;loadQ()}
-function finish(completed){const g=G;if(!g||g.done)return;g.done=true;stopT();
-if(completed)Coins.add(20,'Game Completed');
-const perfect=completed&&g.ok===g.n;if(perfect)Coins.add(100,'Perfect Game Bonus','bonus');
-const td=ymd(new Date());if(g.daily&&completed&&S.dailyDone!==td){S.dailyDone=td;Coins.add(50,'Daily Challenge Reward','daily')}
-const answered=g.ok+g.bad,acc=g.n?Math.round(g.ok/g.n*100):0,dur=Math.round((Date.now()-g.start)/1000),isBest=g.score>S.best;
-S.games++;S.correct+=g.ok;S.wrong+=g.bad;S.totalScore+=g.score;S.best=Math.max(S.best,g.score);
-S.history.unshift({cat:g.cat,diff:g.diff,d:Date.now(),score:g.score,ok:g.ok,n:g.n,coins:g.coins});if(S.history.length>100)S.history.length=100;
-bumpStreak();if(perfect)S.flags.perfect=true;if(completed&&g.n>=10&&g.ok>=g.n*.8&&answered&&g.timeSum/answered<=g.lim*.4)S.flags.speed=true;
-checkAch();g.res={acc,dur,isBest,perfect,completed};save();view='result';render();if(perfect||(isBest&&S.games>1))confetti()}
-/* ===== Backend Play Again + Master Coin ===== */
-const BACKEND_URL='https://mcoin-backend.onrender.com/api/mcoin';
-async function requestBackendAndRestart(daily){
-  if(againBusy)return;
-  againBusy=true;
-  const btn=document.querySelector('[data-a="again"]');
-  let prevText='';
-  if(btn){btn.disabled=true;prevText=btn.textContent;btn.textContent='Please Wait…'}
-  const restore=()=>{if(btn){btn.disabled=false;btn.textContent=prevText||'Play Again'}};
-  try{
-    const user=auth.currentUser;
-    if(!user){console.warn('[PlayAgain] no user');}
-    else{
-      let idToken=null;
-      try{idToken=await user.getIdToken()}catch(e){console.warn('[PlayAgain] token error',e&&e.code)}
-      if(idToken){
-        try{
-          const res=await fetch(BACKEND_URL,{method:'POST',headers:{'Authorization':'Bearer '+idToken}});
-          if(!res.ok)console.warn('[PlayAgain] HTTP',res.status);
-          else{
-            try{
-              const data=await res.json();
-              if(acceptBackendMcoin(data)){updateMasterCoinUI();console.log('[PlayAgain] masterCoin updated',S.masterCoin)}
-              else console.warn('[PlayAgain] invalid response',data);
-            }catch(e){console.warn('[PlayAgain] invalid JSON')}
-          }
-        }catch(e){console.warn('[PlayAgain] network error',e&&e.message)}
-      }
+
+    const firebaseApp = initializeApp(firebaseConfig);
+
+    const db = getFirestore(firebaseApp);
+
+    const auth = getAuth(firebaseApp);
+
+
+    // ============================================================
+    // OPTIONAL FIREBASE ANALYTICS
+    // ============================================================
+
+    isSupported()
+        .then((supported) => {
+            if (supported) {
+                getAnalytics(firebaseApp);
+            }
+        })
+        .catch((error) => {
+            console.warn(
+                "Firebase Analytics unavailable:",
+                error
+            );
+        });
+
+
+    // ============================================================
+    // SUPABASE CONFIGURATION
+    // ============================================================
+
+    const SUPABASE_URL =
+        "https://vpzxilldxgjdjmvolozn.supabase.co";
+
+    const SUPABASE_PUBLISHABLE_KEY =
+        "sb_publishable_-_9UMjK4Ov_d0FPTyobGpw_Ir9CUa5e";
+
+    const supabase = createClient(
+        SUPABASE_URL,
+        SUPABASE_PUBLISHABLE_KEY
+    );
+
+
+    // ============================================================
+    // NEW: BACKEND API CONFIGURATION
+    // Set this to the URL where the Node.js backend is deployed.
+    // You can also define window.APP_UPLOAD_BACKEND_URL in a
+    // separate <script> tag before this module. No secret is
+    // stored here; the backend verifies the Firebase ID token.
+    // ============================================================
+
+    const BACKEND_API_URL = String(
+        window.APP_UPLOAD_BACKEND_URL ||
+        "http://localhost:3000"
+    ).replace(/\/+$/, "");
+
+    // Keep in sync with MAX_APK_MB in backend/.env
+    const MAX_APK_SIZE_MB = 150;
+
+    const MAX_APK_SIZE_BYTES = MAX_APK_SIZE_MB * 1024 * 1024;
+
+    const ALLOWED_APK_MIME_TYPES = [
+        "",
+        "application/vnd.android.package-archive",
+        "application/octet-stream",
+        "application/zip",
+        "application/x-zip-compressed"
+    ];
+
+
+    // ============================================================
+    // ONLY PERMITTED FIRESTORE DOCUMENT
+    // ============================================================
+
+    const STORAGE_DOCUMENT_REF = doc(
+        db,
+        "store",
+        "HLkJZNcBt9XnAACciW2sZHNfmkS2"
+    );
+
+    const SAFE_DOCUMENT_SIZE_LIMIT = 900 * 1024;
+
+
+    // ============================================================
+    // SUPABASE STORAGE BUCKETS
+    // ============================================================
+
+    const BUCKET_APP_FILE = "apk";
+
+    const BUCKET_LOGO = "logo";
+
+    const BUCKET_SCREENSHOT = "picture";
+
+
+    // ============================================================
+    // DOM REFERENCES
+    // ============================================================
+
+    const appName = document.getElementById("appName");
+    const packageName = document.getElementById("packageName");
+    const category = document.getElementById("category");
+
+    // NEW FILTER INPUT REFERENCE
+    const filter = document.getElementById("filter");
+
+    const tags = document.getElementById("tags");
+    const description = document.getElementById("description");
+    const permissions = document.getElementById("permissions");
+    const requiredOs = document.getElementById("requiredOs");
+    const version = document.getElementById("version");
+    const developer = document.getElementById("developer");
+    const releaseNotes = document.getElementById("releaseNotes");
+    const dataSafety = document.getElementById("dataSafety");
+
+    const logoInput = document.getElementById("logoInput");
+    const logoZone = document.getElementById("logoZone");
+    const logoPreviewWrap = document.getElementById("logoPreviewWrap");
+    const logoPreviewImg = document.getElementById("logoPreviewImg");
+    const logoFileName = document.getElementById("logoFileName");
+    const logoFileSize = document.getElementById("logoFileSize");
+    const logoReplaceBtn = document.getElementById("logoReplaceBtn");
+
+    const screenshotInput = document.getElementById("screenshotInput");
+    const screenshotZone = document.getElementById("screenshotZone");
+    const screenshotsGrid = document.getElementById("screenshotsGrid");
+
+    const fileInput = document.getElementById("fileInput");
+    const fileZone = document.getElementById("fileZone");
+    const filePreviewWrap = document.getElementById("filePreviewWrap");
+    const filePreviewName = document.getElementById("filePreviewName");
+    const filePreviewSize = document.getElementById("filePreviewSize");
+    const fileReplaceBtn = document.getElementById("fileReplaceBtn");
+
+    const uploadBtn = document.getElementById("uploadBtn");
+    const toastContainer = document.getElementById("toastContainer");
+
+    // NEW: upload method references
+    const tabApk = document.getElementById("tabApk");
+    const tabPlay = document.getElementById("tabPlay");
+    const panelApk = document.getElementById("panelApk");
+    const panelPlay = document.getElementById("panelPlay");
+    const apkStatus = document.getElementById("apkStatus");
+    const apkInfoCard = document.getElementById("apkInfoCard");
+    const playInput = document.getElementById("playInput");
+    const fetchPlayBtn = document.getElementById("fetchPlayBtn");
+    const playStatus = document.getElementById("playStatus");
+    const playInfoCard = document.getElementById("playInfoCard");
+    const averageRatingInput = document.getElementById("averageRating");
+    const playDataSizeInput = document.getElementById("playDataSize");
+    const playDataSizeHint = document.getElementById("playDataSizeHint");
+    const playInputGroup = document.getElementById("group-playInput");
+    const playInputMessage = document.getElementById("val-playInput");
+
+
+    // ============================================================
+    // VALIDATION REFERENCES
+    // ============================================================
+
+    const validationElements = [
+        {
+            input: appName,
+            message: document.getElementById("val-appName"),
+            group: document.getElementById("group-appName")
+        },
+        {
+            input: packageName,
+            message: document.getElementById("val-package"),
+            group: document.getElementById("group-package")
+        },
+        {
+            input: category,
+            message: document.getElementById("val-category"),
+            group: document.getElementById("group-category")
+        },
+        {
+            input: description,
+            message: document.getElementById("val-description"),
+            group: document.getElementById("group-description")
+        },
+        {
+            input: requiredOs,
+            message: document.getElementById("val-os"),
+            group: document.getElementById("group-os")
+        },
+        {
+            input: version,
+            message: document.getElementById("val-version"),
+            group: document.getElementById("group-version")
+        }
+    ];
+
+
+    // ============================================================
+    // APPLICATION STATE
+    // ============================================================
+
+    let logoFile = null;
+
+    let screenshotFiles = [];
+
+    let appFile = null;
+
+    let isUploading = false;
+
+    let authChecked = false;
+
+    let currentUser = null;
+
+    let uploadSucceeded = false;
+
+    // NEW: "apk" or "play_store"
+    let uploadMode = "apk";
+
+    // NEW: background request state
+    let isAnalyzingApk = false;
+
+    let isFetchingPlay = false;
+
+    let apkAnalysisToken = 0;
+
+    let playFetchToken = 0;
+
+
+    // ============================================================
+    // GENERAL HELPERS
+    // ============================================================
+
+    function formatFileSize(bytes) {
+
+        if (!Number.isFinite(bytes) || bytes < 0) {
+            return "0 B";
+        }
+
+        if (bytes === 0) {
+            return "0 B";
+        }
+
+        const units = ["B", "KB", "MB", "GB", "TB"];
+
+        const index = Math.min(
+            Math.floor(Math.log(bytes) / Math.log(1024)),
+            units.length - 1
+        );
+
+        const value = bytes / Math.pow(1024, index);
+
+        return `${value.toFixed(1)} ${units[index]}`;
     }
-  }catch(err){console.error('[PlayAgain] unexpected',err&&err.message)}
-  finally{againBusy=false;/* Backend request finished: reload the whole site (all data is already saved in LocalStorage) */location.reload()}
-}
-/* In-place game UI update: never rebuilds the page, keeps timer/state/scroll */
-/* Emoji lives renderer: ❤️ active, 🩶 depleted */
-const heartsH=g=>Array.from({length:8},(_,i)=>`<span style="font-size:15px;line-height:1">${i<g.lives?'❤️':'🩶'}</span>`).join('');
-const optsH=(g,q)=>q.o.map((o,i)=>`<button class="opt ${g.locked?(o===q.ans?'ok':i===g.sel?'bad':''):''}" data-a="ans" data-i="${i}" ${g.locked?'disabled':''}>${o}</button>`).join('');
-function paintGame(){const g=G,q=g.qs[g.i];if(view!=='game'||!$('#gq')){view='game';render();g.shown=g.i;return}
-const set=(id,f)=>{const e=$(id);if(e)f(e)};
-set('#gqn',e=>e.textContent=`Question ${g.i+1}/${g.n}`);set('#gprog',e=>e.style.width=(g.i+(g.locked?1:0))/g.n*100+'%');
-set('#gscore',e=>e.textContent=g.score);set('#gstreak',e=>e.textContent=g.streak);set('#ghearts',e=>e.innerHTML=heartsH(g));
-set('#gq',e=>{e.textContent=q.q+' = ?';if(g.shown!==g.i){e.classList.remove('in');void e.offsetWidth;e.classList.add('in')}});g.shown=g.i;
-set('#ghint',e=>{e.innerHTML=g.hint?ic('bulb',16)+' '+esc(g.hint):'';e.hidden=!g.hint});
-set('#gopts',e=>e.innerHTML=tb(optsH(g,q)));updTimer();hud()}
-/* ===== Views ===== */
-const avatarH=(id,fr,sz)=>{const a=AVATARS[id]||AVATARS.default;return`<div class="av" style="width:${sz}px;height:${sz}px;background:${(FRAMES[fr]||FRAMES.none).b}"><div style="background:linear-gradient(135deg,${a.g[0]},${a.g[1]})"><svg width="${sz*.55}" height="${sz*.55}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${a.s}</svg></div></div>`};
-const stat=(l,v)=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`;
-const back=(t,to='profile')=>`<div class="top"><button class="ib" data-a="go" data-v="${to}" aria-label="Back">${ic('back')}</button><h2>${t}</h2></div>`;
-const coinPill=()=>`<span class="row" style="gap:5px">${coinI(18)}<b class="cbal">${S.coins.toLocaleString()}</b></span>`;
-const accP=()=>S.correct+S.wrong?Math.round(S.correct/(S.correct+S.wrong)*100):0;
-const histRow=h=>`<div class="it"><div class="sym" style="background:var(--p)">${{add:'+',sub:'−',mul:'×',div:'÷',mixed:'∑'}[h.cat]||'?'}</div><div class="grow"><b>${CATN[h.cat]}</b> <span class="t2">· ${DIFFN[h.diff]}</span><div class="t2" style="font-size:12px">${fmt(h.d)}</div></div><div style="text-align:right"><b>${h.score} pts</b><div class="t2" style="font-size:12px">${h.ok}/${h.n} · <span class="pos">+${h.coins}</span></div></div></div>`;
-/* Password visibility icons (Eye / Eye-off), icon-only toggle */
-const eyeI=off=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${off?'<path d="M17.94 17.94A10.07 10.07 0 0 1 12 19c-7 0-10-7-10-7a18.5 18.5 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 10 7 10 7a18.5 18.5 0 0 1-2.16 3.19M14.12 14.12a3 3 0 1 1-4.24-4.24"/><path d="M1 1l22 22"/>':'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'}</svg>`;
-const pwBtn=(a,id,n)=>`<button type="button" class="lnk" data-a="${a}" data-t="${id}" data-n="${n}" aria-label="Show ${n}" aria-pressed="false">${eyeI(false)}</button>`;
-function togglePw(btn){const i=btn&&$('#'+btn.dataset.t);if(!i)return;const show=i.type==='password';i.type=show?'text':'password';btn.innerHTML=eyeI(show);btn.setAttribute('aria-pressed',String(show));btn.setAttribute('aria-label',(show?'Hide ':'Show ')+btn.dataset.n)}
-const authErr=m=>{const e=$('#err');if(e){e.textContent=m;e.style.color=''}};
-const authOk=m=>{const e=$('#err');if(e){e.textContent=m;e.style.color='var(--ok)'}};
-const V={
-loading:()=>`<div class="splash page">${logo()}<h1>Math476m9</h1><p style="margin:0;opacity:.85">Solve. Earn. Shine.</p><div class="ld"><i></i></div></div>`,
-/* Public landing page: same markup that is served in the initial HTML, captured once at startup. Never reads S. */
-landing:()=>LANDING_HTML,
-login:()=>`<div class="auth page">${logo()}<h1>Welcome back</h1><p class="t2">Log in to continue your math adventure.</p><div id="err" class="err"></div>
-<label>Email</label><input id="em" type="email" autocomplete="email" placeholder="you@example.com"><label>Password</label>
-<div class="pw"><input id="pw" type="password" autocomplete="current-password" placeholder="Password">${pwBtn('showpw','pw','password')}</div>
-<button class="btn" data-a="login">Log In</button><p class="c"><a data-a="go" data-v="forgot">Forgot password?</a></p>
-<p class="c t2" style="margin-top:18px">Don't have an account? <a data-a="go" data-v="signup">Create Account</a></p>
-<div class="or">or</div>
-<button class="btn gg" data-a="google"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Continue with Google</span></button>
-<p class="c t2 plink"><a data-a="privacy" data-v="login">Privacy Policy</a></p></div>`,
-signup:()=>`<div class="auth page">${logo()}<h1>Create account</h1><p class="t2">Join Math476m9 and start your math adventure.</p><div id="err" class="err"></div>
-<label>Email</label><input id="em" type="email" autocomplete="email" placeholder="you@example.com">
-<label>Password</label><div class="pw"><input id="pw" type="password" autocomplete="new-password" placeholder="At least 6 characters">${pwBtn('showpw','pw','password')}</div>
-<label>Confirm Password</label><div class="pw"><input id="pw2" type="password" autocomplete="new-password" placeholder="Re-enter password">${pwBtn('showpw2','pw2','confirm password')}</div>
-<button class="btn" data-a="signup">Create Account</button>
-<p class="c t2" style="margin-top:18px">Already have an account? <a data-a="go" data-v="login">Login</a></p></div>`,
-forgot:()=>`<div class="auth page">${logo()}<h1>Reset password</h1><p class="t2">Enter your email and we'll send you a password reset link.</p><div id="err" class="err"></div>
-<label>Email</label><input id="em" type="email" autocomplete="email" placeholder="you@example.com">
-<button class="btn" data-a="forgot">Send Reset Link</button><p class="c t2" style="margin-top:14px"><a data-a="go" data-v="login">Back to Login</a></p></div>`,
-home(){const td=ymd(new Date()),done=S.dailyDone===td,hideDaily=dailyHidden(),rec=S.history.slice(0,3),sy={add:['+','#7562E8'],sub:['−','#6B8DFF'],mul:['×','#36B889'],div:['÷','#F4BE52']};
-const daily=hideDaily?'':`<section class="s-daily"><div class="card"><div class="row sp"><div><b>Daily Challenge</b><div class="t2">Mixed Math · Medium · 10 questions</div><div style="margin-top:6px" class="row">${coinI(16)}<b>+50</b> <span class="t2">${done?'Completed today — replay for fun':'reward coins'}</span></div></div><button class="btn sm" data-a="daily">Play</button></div></div></section>`;
-return`<div class="page home${hideDaily?' nodaily':''}"><section class="s-top"><div class="top"><div class="grow"><div class="t2">Hello, Player!</div><h2>${esc(S.username)}</h2></div><div data-a="go" data-v="profile" style="cursor:pointer">${avatarH(S.avatar,S.frame,48)}</div></div></section>
-<section class="s-hero"><div class="hero"><div class="row sp"><div><div style="opacity:.85;font-size:13px">Coin balance</div><div class="row" style="font-size:30px;font-weight:800">${coinI(30)}<span class="cbal">${S.coins.toLocaleString()}</span></div><div style="opacity:.85;font-size:12px">${S.earned.toLocaleString()} earned in total</div></div><button class="btn sm" style="background:rgba(255,255,255,.25)" data-a="go" data-v="shop">Coin Shop</button></div></div></section>
-${daily}
-<section class="s-modes"><h3>Quick modes</h3><div class="modes">${Object.keys(sy).map(k=>`<button class="mode" data-a="quick" data-c="${k}"><span class="sym" style="background:${sy[k][1]}">${sy[k][0]}</span>${CATN[k]}</button>`).join('')}</div></section>
-<section class="s-stats"><h3>Statistics</h3><div class="grid2">${stat('Games played',S.games)}${stat('Correct answers',S.correct)}${stat('Best score',S.best)}${stat('Daily streak',curStreak())}</div></section>
-<section class="s-recent"><div class="row sp"><h3 style="margin:8px 0">Recent activity</h3><a data-a="go" data-v="history">See all</a></div><div class="card list">${rec.length?rec.map(histRow).join(''):'<div class="empty">No games yet. Pick a mode to play your first game.</div>'}</div></section></div>`},
-challenge:()=>{const chip=(k,v,l)=>`<button class="chip ${cfg[k]===v?'on':''}" data-a="cfg" data-k="${k}" data-v="${v}">${l}</button>`;
-return`<div class="page"><h1>Challenge</h1><p class="t2">Choose your setup, then start.</p><h3>Category</h3><div class="chips">${Object.keys(CATN).map(k=>chip('cat',k,CATN[k])).join('')}</div>
-<h3>Difficulty</h3><div class="chips">${Object.keys(DIFFN).map(k=>chip('diff',k,DIFFN[k])).join('')}</div><h3>Questions</h3><div class="chips">${[10,20,30].map(n=>chip('n',n,n)).join('')}</div>
-<div class="card" style="margin-top:14px"><div class="t2">${S.settings.time}s per question · 8 lives · Earn 5 coins per correct answer, 20 for completing, 100 for a perfect game.</div></div><button class="btn" data-a="start">Start Game</button></div>`},
-game(){const g=G,q=g.qs[g.i],pct=(g.i+(g.locked?1:0))/g.n*100;
-return`<div class="page"><div class="gtop"><button class="ib" data-a="exit" aria-label="Exit">${ic('back')}</button><div class="qn" id="gqn">Question ${g.i+1}/${g.n}</div><div class="tmr">${ic('clock',17)}<b id="tm">${Math.max(0,g.t)}s</b></div></div>
-<div class="bar"><i id="gprog" style="width:${pct}%"></i></div><div class="gstat"><span>Score <b id="gscore">${g.score}</b></span><span style="font-size:15px;line-height:1">🔥</span><span><b id="gstreak">${g.streak}</b></span><span id="ghearts">${heartsH(g)}</span><span>${coinI(14)}<b class="cbal">${S.coins}</b></span></div>
-<div class="bar t"><i id="tbar" style="width:${Math.max(0,g.t/g.lim*100)}%"></i></div><div class="qcard in" id="gq">${esc(q.q)} = ?</div><div class="hint" id="ghint" ${g.hint?'':'hidden'}>${g.hint?ic('bulb',16)+' '+esc(g.hint):''}</div>
-<div class="opts" id="gopts">${optsH(g,q)}</div>
-<div class="acts"><button data-a="hint">${ic('bulb',20)}Hint · ${COST.hint}</button><button data-a="skip">${ic('skip',20)}Skip · ${COST.skip}</button><button data-a="time">${ic('clock',20)}+10s · ${COST.time}</button></div></div>`},
-result(){const g=G,r=g.res;return`<div class="page c"><div class="logo tro" style="background:${r.perfect?'var(--gold)':''}">${ic('trophy',40)}</div><h1>${r.completed?'Game Completed':'Game Over'}</h1><p class="t2">${r.perfect?'Perfect game! Incredible.':r.isBest?'New best score!':CATN[g.cat]+' · '+DIFFN[g.diff]}</p>
-<div class="hero" style="margin-top:14px"><div style="opacity:.85">Final score</div><div style="font-size:44px;font-weight:800">${g.score}</div></div>
-<div class="grid2" style="text-align:left">${stat('Correct',g.ok)}${stat('Wrong',g.bad)}${stat('Skipped',g.skip)}${stat('Accuracy',r.acc+'%')}${stat('Coins earned','+'+g.coins)}${stat('Best score',S.best)}${stat('Duration',r.dur+'s')}${stat('Questions',g.n)}</div>
-<button class="btn" data-a="again">Play Again</button><button class="btn ghost" data-a="go" data-v="home">Return Home</button><button class="btn ghost" data-a="go" data-v="profile">View Statistics</button></div>`},
-shop(){const tabs=[['boosters','Game Boosters'],['themes','Themes'],['avatars','Avatars'],['frames','Profile Decorations']];let body='';
-if(shopTab==='boosters')body=[['hint','Hint','Shows a helpful clue for the current question.'],['skip','Skip Question','Skip a question without losing a life.'],['time','Extra Time','Adds 10 seconds. Once per question.'],['revive','Revive','Continue after running out of lives. Once per game.']].map(b=>`<div class="card row"><div class="sym" style="background:var(--p)">${ic('bulb',20)}</div><div class="grow"><b>${b[1]}</b><div class="t2">${b[2]}</div></div><div class="row" style="gap:4px">${coinI(16)}<b>${COST[b[0]]}</b></div></div>`).join('')+'<p class="t2 c" style="grid-column:1/-1">Boosters are paid for when you use them during a game.</p>';
-else body=Object.keys(CAT[shopTab]).map(id=>{const it=CAT[shopTab][id],has=S[OWN[shopTab]].includes(id),eq=S[KEY[shopTab]]===id;
-const pv=shopTab==='themes'?`<div class="pre" style="background:linear-gradient(135deg,${it.g[0]},${it.g[1]})"></div>`:shopTab==='avatars'?avatarH(id,'none',48):avatarH(S.avatar,id,48);
-return`<div class="card row">${pv}<div class="grow"><b>${it.n}</b><div class="t2">${it.c?it.c.toLocaleString()+' coins':'Free'}</div></div>${eq?'<button class="btn sm" disabled>Equipped</button>':has?`<button class="btn sm ghost" data-a="equip" data-k="${shopTab}" data-id="${id}">Equip</button>`:`<button class="btn sm" data-a="buy" data-k="${shopTab}" data-id="${id}">Buy</button>`}</div>`}).join('');
-return`<div class="page"><div class="row sp"><h1>Coin Shop</h1>${coinPill()}</div><div class="tabs">${tabs.map(t=>`<button class="chip ${shopTab===t[0]?'on':''}" data-a="tab" data-v="${t[0]}">${t[1]}</button>`).join('')}</div><div class="shopg">${body}</div></div>`},
-profile(){const l=(a,v,i,t)=>`<div class="it" data-a="${a}" data-v="${v||''}" style="cursor:pointer"><span style="color:var(--p)">${ic(i)}</span><div class="grow"><b>${t}</b></div><span class="t2">›</span></div>`;
-const mc=getMasterCoin(S.id);
-return`<div class="page"><div class="c" style="margin-top:6px"><div style="display:inline-block">${avatarH(S.avatar,S.frame,92)}</div><h1 style="margin-bottom:0">${esc(S.username)}</h1><div class="t2">${esc(S.email)}</div></div>
-<h3>Statistics</h3><div class="grid2">${stat('Total games',S.games)}${stat('Total score',S.totalScore)}${stat('Correct answers',S.correct)}${stat('Accuracy',accP()+'%')}${stat('Best score',S.best)}${stat('Daily streak',curStreak())}${stat('Highest answer streak',S.maxStreak)}</div>
-<h3>Coins</h3><div class="grid2">${stat('Balance',S.coins.toLocaleString())}${stat('Total earned',S.earned.toLocaleString())}${stat('Total spent',S.spent.toLocaleString())}<div class="stat"><b id="mc-value">${mc.toLocaleString()}</b><span class="row" style="gap:5px"><span style="font-size:14px;line-height:1">👑</span>Master Coin</span></div></div>
-<div class="card list" style="margin-top:14px">${l('tab2','avatars','user','Change Avatar')}${l('tab2','themes','moon','Change Theme')}${l('go','coins','clock','Coin History')}${l('go','history','list','Game History')}${l('go','ach','trophy','Achievements')}${l('go','settings','gear','Settings')}${l('privacy','profile','shield','Privacy Policy')}${l('about','profile','info','About Math476m9')}${l('logout','','out','Logout')}</div></div>`},
-history:()=>`<div class="page">${back('Game History')}<div class="card list">${S.history.length?S.history.map(histRow).join(''):'<div class="empty">No games played yet. Your results will appear here.</div>'}</div></div>`,
-coins:()=>`<div class="page">${back('Coin History')}<div class="card list">${S.tx.length?S.tx.map(t=>`<div class="it"><div class="grow"><b>${esc(t.t)}</b><div class="t2" style="font-size:12px">${esc(t.type)} · ${fmt(t.d)}</div></div><span class="${t.n>0?'pos':'neg'}">${t.n>0?'+':'−'}${Math.abs(t.n)} Coins</span></div>`).join(''):'<div class="empty">No coin activity yet.</div>'}</div></div>`,
-ach(){const row=(a,u)=>`<div class="it ${u?'':'lock'}"><span style="color:${u?'var(--gold)':'var(--t2)'}">${ic('trophy',26)}</span><div class="grow"><b>${a.n}</b><div class="t2" style="font-size:13px">${a.d}</div>${u?`<div class="pos" style="font-size:12px">Unlocked ${fmt(S.ach[a.id])}</div>`:''}</div></div>`;
-const un=ACH.filter(a=>S.ach[a.id]),lk=ACH.filter(a=>!S.ach[a.id]);
-return`<div class="page">${back('Achievements')}<h3>Unlocked (${un.length})</h3><div class="card list">${un.length?un.map(a=>row(a,1)).join(''):'<div class="empty">Nothing unlocked yet. Play a game to start.</div>'}</div><h3>Locked (${lk.length})</h3><div class="card list">${lk.length?lk.map(a=>row(a,0)).join(''):'<div class="empty">All achievements unlocked!</div>'}</div></div>`},
-settings(){const st=S.settings,tg=(k,t)=>`<div class="it"><div class="grow"><b>${t}</b></div><button class="sw ${st[k]?'on':''}" data-a="tog" data-k="${k}" aria-label="${t}"></button></div>`,
-ch=(k,v,l)=>`<button class="chip ${st[k]===v?'on':''}" data-a="set" data-k="${k}" data-v="${v}">${l}</button>`;
-return`<div class="page">${back('Settings')}<div class="card list">${tg('sound','Sound')}${tg('vibe','Vibration')+(navigator.vibrate?'':'<div class="t2" style="font-size:12px">Vibration is not supported on this device.</div>')}</div>
-<h3>Appearance</h3><div class="chips">${ch('dark',false,'Light Theme')}${ch('dark',true,'Dark Theme')}</div>
-<h3>Default difficulty</h3><div class="chips">${Object.keys(DIFFN).map(k=>ch('diff',k,DIFFN[k])).join('')}</div>
-<h3>Seconds per question</h3><div class="chips">${[10,20,30,45].map(n=>ch('time',n,n+'s')).join('')}</div>
-<div class="card list" style="margin-top:16px"><div class="it" data-a="info" data-v="privacy" style="cursor:pointer"><b>Privacy Policy</b></div><div class="it" data-a="info" data-v="terms" style="cursor:pointer"><b>Terms &amp; Conditions</b></div><div class="it" data-a="info" data-v="about" style="cursor:pointer"><b>About Math476m9</b></div></div>
-<button class="btn red" data-a="resetq">Reset Game Data</button><button class="btn ghost" data-a="logout">Logout</button></div>`},
-/* Privacy Policy page: works without login (never reads S). Back target depends on where it was opened from. */
-privacy:()=>`<div class="page"><div class="top"><button class="ib" data-a="privback" aria-label="Back">${ic('back')}</button><h2>Privacy Policy</h2></div>
-<div class="card doc">
-<h3>Math476m9</h3>
-<p class="meta">This page describes how the Math476m9 app handles information, based on how the app is built today.</p>
-<h3>Introduction</h3>
-<p>Math476m9 is a math challenge and brain training game that runs in your web browser. This policy explains what information the app uses, where it is kept, and which outside services the app connects to.</p>
-<h3>Account authentication</h3>
-<p>To play, you sign in with an email address and password, or with Google. You can also create an account and request a password reset email. The app uses your account's email address and a unique account ID to identify you and to keep your game data separate from other accounts on the same browser.</p>
-<h3>Firebase Authentication</h3>
-<p>Sign-in, account creation and password reset are handled by Firebase Authentication, a service provided by Google. Your email and password are sent to Firebase for these actions. The app does not store your password in its own data. Firebase also keeps your sign-in session in your browser, managed by Firebase, so you can stay signed in. How Firebase handles data is described in Google's own privacy policy.</p>
-<h3>Google sign-in</h3>
-<p>If you choose "Continue with Google", a Google sign-in window opens and Firebase receives the result. The app then uses the email address and display name returned for your account. If no display name is available, your username is taken from the first part of your email address.</p>
-<h3>Locally stored game data (browser LocalStorage)</h3>
-<p>Your game progress is saved in your browser's LocalStorage on your own device, under a key based on your account ID. It includes:</p>
-<ul>
-<li>Your username and email address</li>
-<li>Coins, coin history and your Master Coin balance</li>
-<li>Game statistics and game history</li>
-<li>Unlocked themes, avatars and frames, and which ones you have equipped</li>
-<li>Achievements and Daily Challenge progress and streaks</li>
-<li>Your settings (sound, vibration, light or dark appearance, difficulty and time per question)</li>
-</ul>
-<p>Older versions of the app may have saved data under earlier LocalStorage names. If found, the app reads it to carry your progress over.</p>
-<h3>Data storage</h3>
-<p>Game data is kept in the browser on the device you use. It is not stored in an account that follows you across devices, so playing on another browser or device starts with separate local data. Data kept locally can be viewed or changed by anyone who can use that device and browser.</p>
-<h3>External services and network requests</h3>
-<ul>
-<li><b>Firebase Authentication:</b> the Firebase sign-in library is loaded from Google's servers (gstatic.com), and sign-in requests are sent to Firebase.</li>
-<li><b>Master Coin service:</b> when you tap "Play Again" after a game, the app sends a request to its backend at mcoin-backend.onrender.com. The request includes a Firebase sign-in token so the service can identify your account. The service replies with a Master Coin value, which the app saves in your local data.</li>
-<li><b>Advertising:</b> the app shows a banner ad. The ad is loaded as a script from bauval.org, a third-party ad provider. The app does not control what that provider collects or how it uses it. Please refer to the provider's own policies.</li>
-</ul>
-<h3>Clearing locally saved data</h3>
-<ul>
-<li>In Settings, "Reset Game Data" erases the coins, statistics, history, purchases and achievements saved for your account on this device. Your login stays.</li>
-<li>Logging out does not delete the locally saved game data.</li>
-<li>Clearing your browser's site data also removes the saved game data. This cannot be undone.</li>
-</ul>
-<h3>Account information</h3>
-<p>Your account (email address and sign-in details) is managed by Firebase Authentication. The app does not include a built-in option to delete your account.</p>
-<h3>Privacy-related user information</h3>
-<p>The app does not ask for payment details. Coins in the game are virtual. Please do not share your password with others, and use a device you trust, because saved game data stays in the browser on that device.</p>
-<h3>Contact</h3>
-<p>No contact details are provided in the app, so none are listed here.</p>
-</div></div>`,
-/* About page: works without login (never reads S). Back target depends on where it was opened from. */
-about:()=>`<div class="page"><div class="top"><button class="ib" data-a="aboutback" aria-label="Back">${ic('back')}</button><h2>About Math476m9</h2></div>
-<div class="card doc c" style="padding-bottom:6px">${logo()}<h1 style="margin-top:4px">Math476m9</h1><p class="meta">Version 1.0</p></div>
-<div class="card doc">
-<h3>Introduction</h3>
-<p>Math476m9 is a mobile-first math challenge and brain training game. Answer quick questions, earn coins, and build your daily streak.</p>
-<h3>Purpose</h3>
-<p>The app is designed to make mental math practice fun, with short games, rewards and goals that encourage you to keep playing.</p>
-<h3>Math gameplay</h3>
-<ul>
-<li><b>Addition</b></li>
-<li><b>Subtraction</b></li>
-<li><b>Multiplication</b></li>
-<li><b>Division</b></li>
-<li><b>Mixed Math</b>, which combines all four</li>
-</ul>
-<p>Choose a difficulty (Easy, Medium, Hard or Expert) and a game length of 10, 20 or 30 questions. Each question has four answer choices and a timer. You have 8 lives per game. Optional boosters (Hint, Skip, Extra Time and Revive) can be bought with coins.</p>
-<h3>Daily Challenge</h3>
-<p>A Mixed Math challenge at Medium difficulty with 10 questions. Completing it earns bonus coins once per day. Your daily streak is tracked.</p>
-<h3>Coins and rewards</h3>
-<p>Earn coins for correct answers, completing a game, streaks and perfect games. The game also tracks a Master Coin balance. Coins are virtual game currency.</p>
-<h3>Themes, avatars and frames</h3>
-<p>Spend coins in the Coin Shop to unlock color themes, avatars and profile frames. Light and dark appearance can be switched in Settings.</p>
-<h3>Achievements and statistics</h3>
-<p>Unlock achievements as you play, and view your statistics, game history and coin history from your profile.</p>
-</div></div>`};
-const INFO={privacy:['Privacy Policy','Sign-in is handled by Firebase Authentication. Your game progress is stored in this browser (LocalStorage) under your account ID. Clearing browser data erases it.'],
-terms:['Terms &amp; Conditions','Math476m9 is a demo game. Coins are virtual, have no cash value, and cannot be withdrawn, transferred or exchanged. Local data can be edited by the device owner.'],
-about:['About Math476m9','Math476m9 v1.0 — a mobile-first math challenge game. Sign in with email or Google (Firebase Authentication).']};
-/* ===== Router / Renderer ===== */
-const NONAV=['loading','landing','login','signup','forgot','result','history','ach','coins','settings','game','privacy','about'];
-const NAVHL={history:'profile',ach:'profile',coins:'profile',settings:'profile',privacy:'profile',about:'profile'};
-const wide=window.matchMedia('(min-width:1024px)');
-function navSync(){const nav=$('#nav');if(!nav)return;const hide=wide.matches?(['loading','landing','login','signup','forgot','game'].includes(view)||((view==='privacy'||view==='about')&&!S)):NONAV.includes(view);nav.style.display=hide?'none':'flex';const cur=NAVHL[view]||view;nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.v===cur;b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')})}
-if(wide.addEventListener)wide.addEventListener('change',navSync);
-function render(){const v=$('#view'),same=view===lastView,st=v.scrollTop;v.classList.toggle('same',same);v.dataset.v=view;v.innerHTML=tb((V[view]||V.home)());if(same)v.scrollTop=st;lastView=view;const nav=$('#nav');
-if(!nav.children.length)nav.innerHTML=tb([['home','Home','home'],['challenge','Challenge','play'],['shop','Shop','shop'],['profile','Profile','user']].map(n=>`<button data-a="go" data-v="${n[0]}">${ic(n[2],22)}${n[1]}</button>`).join(''));
-navSync();
-if(view==='profile')updateMasterCoinUI();
-scheduleDailyRefresh()}
-function go(v){if(v!=='game'&&v!=='result'){stopT();G=null}view=v;render();$('#view').scrollTop=0}
-/* ===== Actions ===== */
-const val=id=>($('#'+id)||{value:''}).value.trim();
-const validEmail=e=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
-function buy(k,id){const it=CAT[k][id],own=S[OWN[k]];if(!it||own.includes(id))return;if(!Coins.spend(it.c,it.n+' Purchased'))return noCoins();own.push(id);T(it.n+' unlocked!','good');checkAch();save();render()}
-const FBERR={'auth/invalid-email':'Enter a valid email address.','auth/missing-email':'Enter your email address.','auth/invalid-credential':'Incorrect email or password.','auth/wrong-password':'Incorrect email or password.','auth/user-not-found':'Incorrect email or password.','auth/invalid-login-credentials':'Incorrect email or password.','auth/user-disabled':'This account has been disabled.','auth/too-many-requests':'Too many attempts. Please wait a moment and try again.','auth/network-request-failed':'Network problem. Check your connection and try again.','auth/popup-closed-by-user':'Google sign-in was cancelled.','auth/cancelled-popup-request':'Google sign-in was cancelled.','auth/popup-blocked':'The sign-in popup was blocked. Allow popups for this page and try again.','auth/unauthorized-domain':'This domain is not authorized for Google sign-in. Add it in the Firebase Console.','auth/operation-not-allowed':'This sign-in method is not enabled yet.','auth/operation-not-supported-in-this-environment':'Google sign-in is not supported here. Open the app over https and try again.','auth/email-already-in-use':'That email is already registered. Try logging in instead.','auth/weak-password':'Your password is too weak. Use at least 6 characters.','auth/missing-password':'Enter a password.','auth/credential-already-in-use':'This credential is already linked to another account.'};
-async function authRun(btn,lb,fn){if(pending||busy)return;pending=true;authErr('');const b=document.querySelector('[data-a="'+btn+'"]'),t=b&&(b.querySelector('span')||b);if(b){b.disabled=true;t.textContent=lb[1]}
-try{await fn()}catch(e){loginFlow=false;authErr(FBERR[e&&e.code]||'Something went wrong. Please try again.')}
-finally{pending=false;const b2=document.querySelector('[data-a="'+btn+'"]');if(b2){b2.disabled=false;(b2.querySelector('span')||b2).textContent=lb[0]}}}
-function enterApp(msg){if(busy)return;busy=true;view='loading';render();setTimeout(()=>{busy=false;go('home');T(msg,'good')},1400)}
-const act={
-go:d=>{if(!busy)go(d.v)},mhide:()=>M.hide(),
-/* Privacy Policy / About pages. data-v on the trigger records where it was opened from. Both work without login. */
-privacy:d=>{if(busy)return;privFrom=d.v==='profile'&&S?'profile':d.v==='landing'?'landing':'login';go('privacy')},
-privback:()=>{if(busy)return;go(privFrom==='profile'&&S?'profile':privFrom==='landing'?'landing':'login')},
-about:d=>{if(busy)return;aboutFrom=(d.v==='landing'||!S)?'landing':'profile';go('about')},
-aboutback:()=>{if(busy)return;go(aboutFrom==='profile'&&S?'profile':'landing')},
-showpw:e=>togglePw(e),
-showpw2:e=>togglePw(e),
-login(){const em=val('em'),pw=$('#pw').value;if(!em||!pw)return authErr('Enter your email and password.');if(!validEmail(em))return authErr('Enter a valid email address.');
-authRun('login',['Log In','Signing in…'],async()=>{loginFlow=true;await signInWithEmailAndPassword(auth,em,pw)})},
-signup(){const em=val('em'),pw=$('#pw').value,pw2=$('#pw2').value;
-if(!em||!pw||!pw2)return authErr('Fill in all fields.');
-if(!validEmail(em))return authErr('Enter a valid email address.');
-if(pw.length<6)return authErr('Password must be at least 6 characters.');
-if(pw!==pw2)return authErr('Passwords do not match.');
-authRun('signup',['Create Account','Creating account…'],async()=>{loginFlow=true;await createUserWithEmailAndPassword(auth,em,pw)})},
-google:()=>authRun('google',['Continue with Google','Opening Google…'],async()=>{loginFlow=true;await signInWithPopup(auth,new GoogleAuthProvider())}),
-forgot(){const em=val('em');if(!em)return authErr('Enter your email address.');if(!validEmail(em))return authErr('Enter a valid email address.');
-authRun('forgot',['Send Reset Link','Sending…'],async()=>{await sendPasswordResetEmail(auth,em);authOk('Password reset email sent. Check your inbox (and spam folder).')})},
-logout(){M.hide();signOut(auth).catch(()=>T('Could not log out. Please try again.','bad'))},
-quick(d){cfg.cat=d.c;cfg.diff=S.settings.diff;go('challenge')},
-cfg(d){cfg[d.k]=d.k==='n'?+d.v:d.v;render()},start:()=>startGame(false),daily:()=>startDaily(),
-again:()=>{const dl=G&&G.daily;requestBackendAndRestart(dl)},
-ans:d=>answer(+d.i),
-hint(){const g=G;if(!g||g.locked||g.hint)return;if(!Coins.spend(COST.hint,'Hint Purchased'))return noCoins();g.hint=g.qs[g.i].h;paintGame()},
-skip(){const g=G;if(!g||g.locked||g.skipped)return;if(!Coins.spend(COST.skip,'Question Skipped'))return noCoins();g.skipped=true;g.locked=true;g.skip++;stopT();T('Question skipped');setTimeout(()=>{if(G===g)nextQ()},300)},
-time(){const g=G;if(!g||g.locked)return;if(g.extra)return T('Extra time already used on this question.');if(!Coins.spend(COST.time,'Extra Time Purchased'))return noCoins();g.extra=true;g.t+=10;g.lim+=10;updTimer();T('+10 seconds','good')},
-exit:()=>confirmM('Exit game?','Your progress will be lost. Coins already earned are kept.','exitok'),
-exitok(){M.hide();go('home')},
-revive(){const g=G;if(!g||g.revived)return;if(!Coins.spend(COST.revive,'Revive Purchased')){M.hide();return noCoins()}g.revived=true;g.lives=1;M.hide();T('Revived with 1 life','good');nextQ()},
-endgame(){M.hide();finish(false)},
-toshop(){M.hide();go('shop')},tab:d=>{shopTab=d.v;render()},tab2:d=>{shopTab=d.v;go('shop')},
-buy:d=>buy(d.k,d.id),
-equip(d){const own=S[OWN[d.k]];if(!own.includes(d.id))return;S[KEY[d.k]]=d.id;save();applyTheme();T(CAT[d.k][d.id].n+' equipped','good');render()},
-tog(d){S.settings[d.k]=!S.settings[d.k];save();render()},
-set(d){const v=d.v==='true'?true:d.v==='false'?false:isNaN(+d.v)?d.v:+d.v;S.settings[d.k]=v;save();applyTheme();render()},
-info(d){const i=INFO[d.v];M.show(`<h2>${i[0]}</h2><p>${i[1]}</p><button class="btn" data-a="mhide">Close</button>`)},
-resetq:()=>confirmM('Reset all game data?','This erases coins, stats, history, purchases and achievements for this account. Your login stays. This cannot be undone.','resetok'),
-resetok(){if(!S||!S.id)return;const keepHide=S.dailyHideUntil;const f=getDefaultUserData();f.id=S.id;f.username=S.username;f.email=S.email;f.dailyHideUntil=keepHide;S=f;save();applyTheme();M.hide();Coins.add(100,'Welcome Bonus','bonus');T('Game data reset','good');go('home')}};
-document.addEventListener('submit',e=>e.preventDefault());
-document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(t&&act[t.dataset.a]){/* landing-page links carry an href for crawlers; the router handles the click */if(t.tagName==='A'&&t.hasAttribute('href'))e.preventDefault();act[t.dataset.a](t.dataset.a==='showpw'||t.dataset.a==='showpw2'?t:t.dataset,e)}});
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('input')){const b=document.querySelector('.auth .btn')||document.querySelector('#modal .btn.sm:last-child');if(b)b.click()}});
-/* Timers can be throttled while a tab sleeps: re-check the Daily Challenge when the tab becomes visible again */
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S&&view==='home')render()});
-$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'&&!M.sticky)M.hide()});
-/* ===== Boot ===== */
-/* Public pages reachable by hash for signed-out visitors (landing page links carry these as href values) */
-const HASHV={'#login':'login','#signup':'signup','#about':'about','#privacy':'privacy'};
-onAuthStateChanged(auth,u=>{
-if(u){const same=S&&S.id===u.uid;if(!same)loadUser(u);
-if(loginFlow){loginFlow=false;enterApp('Welcome, '+S.username+'!')}else if(!same){busy=false;view='home';render()}}
-else{const first=!booted;S=null;email=null;loginFlow=false;busy=false;applyTheme();M.hide();
-if(first){/* First visit while signed out: show the public landing page (already present in the HTML) */
-const t=HASHV[location.hash]||'landing';if(t==='privacy')privFrom='landing';if(t==='about')aboutFrom='landing';if(t==='landing')lastView='landing';go(t)}
-else go('login')}
-booted=true});
-})();
+
+
+    function getFileExtension(filename) {
+
+        const parts = String(filename).split(".");
+
+        return parts.length > 1
+            ? parts.pop().toLowerCase()
+            : "";
+    }
+
+
+    function isImageFile(file) {
+
+        return Boolean(
+            file &&
+            typeof file.type === "string" &&
+            file.type.startsWith("image/")
+        );
+    }
+
+
+    function createUniqueId() {
+
+        if (
+            window.crypto &&
+            typeof window.crypto.randomUUID === "function"
+        ) {
+            return window.crypto.randomUUID();
+        }
+
+        return (
+            Date.now().toString(36) +
+            "_" +
+            Math.random().toString(36).slice(2) +
+            "_" +
+            Math.random().toString(36).slice(2)
+        );
+    }
+
+
+    function getSafeFileName(originalName) {
+
+        const extension = getFileExtension(originalName);
+
+        const baseName = String(originalName)
+            .replace(/\.[^.]+$/, "")
+            .replace(/[^a-zA-Z0-9_-]/g, "_")
+            .slice(0, 100);
+
+        const safeBase = baseName || "file";
+
+        return extension
+            ? `${safeBase}.${extension}`
+            : safeBase;
+    }
+
+
+    function parseCommaSeparated(value) {
+
+        return String(value)
+            .split(",")
+            .map(item => item.trim())
+            .filter(item => item.length > 0);
+    }
+
+
+    function getCurrentAuthenticatedUser(expectedUid = null) {
+
+        const user = auth.currentUser;
+
+        if (!user || !user.uid) {
+            throw new Error(
+                "Authentication is required. Please sign in before uploading."
+            );
+        }
+
+        if (
+            expectedUid &&
+            user.uid !== expectedUid
+        ) {
+            throw new Error(
+                "The authenticated account changed during upload. Please try again."
+            );
+        }
+
+        return user;
+    }
+
+
+    // ============================================================
+    // RANDOM APPLICATION RECORD KEY GENERATOR
+    // Format: UNIX_TIMESTAMP_8_RANDOM_CHARACTERS
+    // Example: 1794567890123_aB7xP9kQ
+    // ============================================================
+
+    function generateRandomCharacters(length = 8) {
+
+        const characters =
+            "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+
+        const randomValues = new Uint8Array(length);
+
+        window.crypto.getRandomValues(randomValues);
+
+        let result = "";
+
+        for (let index = 0; index < length; index++) {
+
+            result += characters[
+                randomValues[index] % characters.length
+            ];
+        }
+
+        return result;
+    }
+
+
+    function getNextAppKey(existingData) {
+
+        const existingKeys = existingData || {};
+
+        for (let attempt = 0; attempt < 20; attempt++) {
+
+            const timestamp = Date.now();
+
+            const randomCharacters =
+                generateRandomCharacters(8);
+
+            const appKey =
+                `${timestamp}_${randomCharacters}`;
+
+            if (
+                !Object.prototype.hasOwnProperty.call(
+                    existingKeys,
+                    appKey
+                )
+            ) {
+                return appKey;
+            }
+        }
+
+        throw new Error(
+            "Could not generate a unique application record key. Please try again."
+        );
+    }
+
+
+    // ============================================================
+    // TOAST NOTIFICATION SYSTEM
+    // ============================================================
+
+    function showToast(message, type = "info", duration = 5000) {
+
+        const iconMap = {
+            info: "fa-info-circle",
+            success: "fa-check-circle",
+            error: "fa-exclamation-circle"
+        };
+
+        const toast = document.createElement("div");
+
+        toast.className =
+            `toast ${
+                type === "success" || type === "error"
+                    ? type
+                    : ""
+            }`;
+
+        const icon = document.createElement("i");
+
+        icon.className =
+            `fas ${iconMap[type] || iconMap.info} toast-icon`;
+
+        const text = document.createElement("span");
+
+        text.className = "toast-msg";
+
+        text.textContent = String(message);
+
+        const closeButton = document.createElement("button");
+
+        closeButton.className = "toast-close";
+
+        closeButton.type = "button";
+
+        closeButton.setAttribute("aria-label", "Dismiss");
+
+        closeButton.textContent = "×";
+
+        closeButton.addEventListener("click", () => {
+            toast.remove();
+        });
+
+        toast.append(icon, text, closeButton);
+
+        toastContainer.appendChild(toast);
+
+        if (duration > 0) {
+            window.setTimeout(() => {
+                if (toast.parentNode) {
+                    toast.remove();
+                }
+            }, duration);
+        }
+    }
+
+
+    // ============================================================
+    // UPLOAD BUTTON STATE
+    // ============================================================
+
+    function updateUploadButton() {
+
+        const canUpload =
+            authChecked &&
+            Boolean(currentUser) &&
+            Boolean(auth.currentUser) &&
+            !isUploading &&
+            !isAnalyzingApk &&
+            !uploadSucceeded;
+
+        uploadBtn.disabled = !canUpload;
+
+        if (isUploading) {
+            return;
+        }
+
+        uploadBtn.innerHTML =
+            '<i class="fas fa-cloud-upload-alt" style="font-size:18px;"></i> Upload App';
+    }
+
+
+    function setUploadProgress(label) {
+
+        uploadBtn.disabled = true;
+
+        uploadBtn.innerHTML =
+            `<i class="fas fa-spinner fa-spin"></i> ${label}`;
+    }
+
+
+    // ============================================================
+    // NEW: STATUS LINE + INFO CARD HELPERS
+    // All dynamic text is inserted with textContent (APK and
+    // Play Store data is untrusted and must never be parsed as HTML).
+    // ============================================================
+
+    function setStatus(element, state, message) {
+
+        element.className = "status-line";
+
+        element.textContent = "";
+
+        if (!state || !message) {
+            return;
+        }
+
+        const iconClass = {
+            loading: "fa-spinner fa-spin",
+            success: "fa-check-circle",
+            error: "fa-exclamation-circle",
+            info: "fa-info-circle"
+        }[state] || "fa-info-circle";
+
+        const icon = document.createElement("i");
+
+        icon.className = `fas ${iconClass}`;
+
+        const text = document.createElement("span");
+
+        text.textContent = message;
+
+        element.append(icon, text);
+
+        element.classList.add("show", state);
+    }
+
+
+    function renderInfoCard(card, title, iconUrl, rows) {
+
+        card.textContent = "";
+
+        const head = document.createElement("div");
+
+        head.className = "info-card-head";
+
+        if (iconUrl) {
+
+            const image = document.createElement("img");
+
+            image.src = iconUrl;
+
+            image.alt = "App icon";
+
+            head.appendChild(image);
+        }
+
+        const titleElement = document.createElement("div");
+
+        titleElement.className = "info-card-title";
+
+        titleElement.textContent = title || "Unnamed app";
+
+        head.appendChild(titleElement);
+
+        card.appendChild(head);
+
+        rows
+            .filter(row => row.value !== undefined && row.value !== null && String(row.value) !== "")
+            .forEach(row => {
+
+                const rowElement = document.createElement("div");
+
+                rowElement.className = "info-row";
+
+                const label = document.createElement("span");
+
+                label.className = "info-label";
+
+                label.textContent = row.label;
+
+                const value = document.createElement("span");
+
+                value.className = "info-value";
+
+                value.textContent = String(row.value);
+
+                rowElement.append(label, value);
+
+                card.appendChild(rowElement);
+            });
+
+        card.classList.add("show");
+    }
+
+
+    function hideInfoCard(card) {
+
+        card.textContent = "";
+
+        card.classList.remove("show");
+    }
+
+
+    // Writes a value into a form field and clears its validation error.
+    function fillField(input, value) {
+
+        if (value === undefined || value === null) {
+            return;
+        }
+
+        const text = String(value).trim();
+
+        if (!text) {
+            return;
+        }
+
+        input.value = text;
+
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+
+
+    async function dataUrlToFile(dataUrl, baseName) {
+
+        const response = await fetch(dataUrl);
+
+        const blob = await response.blob();
+
+        const extensionMap = {
+            "image/png": "png",
+            "image/jpeg": "jpg",
+            "image/webp": "webp"
+        };
+
+        const extension = extensionMap[blob.type] || "png";
+
+        return new File(
+            [blob],
+            `${baseName || "logo"}.${extension}`,
+            { type: blob.type || "image/png" }
+        );
+    }
+
+
+    async function callBackend(path, options = {}) {
+
+        const user = getCurrentAuthenticatedUser();
+
+        let token;
+
+        try {
+            token = await user.getIdToken();
+        } catch (error) {
+            throw new Error(
+                "Could not verify your sign-in. Please sign in again."
+            );
+        }
+
+        const headers = {
+            ...(options.headers || {}),
+            Authorization: `Bearer ${token}`
+        };
+
+        let response;
+
+        try {
+
+            response = await fetch(`${BACKEND_API_URL}${path}`, {
+                ...options,
+                headers
+            });
+
+        } catch (error) {
+
+            throw new Error(
+                "Could not reach the backend server. Check that it is running and that BACKEND_API_URL / CORS are configured correctly."
+            );
+        }
+
+        let payload = null;
+
+        try {
+            payload = await response.json();
+        } catch (error) {
+            payload = null;
+        }
+
+        if (!response.ok || !payload || payload.ok !== true) {
+
+            throw new Error(
+                (payload && payload.error) ||
+                `The backend returned an error (HTTP ${response.status}).`
+            );
+        }
+
+        return payload.data;
+    }
+
+
+    // ============================================================
+    // NEW: UPLOAD METHOD SWITCHING (no reload, no data reset)
+    // ============================================================
+
+    function setUploadMode(mode) {
+
+        uploadMode = mode === "play_store" ? "play_store" : "apk";
+
+        const isApk = uploadMode === "apk";
+
+        tabApk.classList.toggle("active", isApk);
+
+        tabPlay.classList.toggle("active", !isApk);
+
+        tabApk.setAttribute("aria-selected", String(isApk));
+
+        tabPlay.setAttribute("aria-selected", String(!isApk));
+
+        panelApk.classList.toggle("hidden", !isApk);
+
+        panelPlay.classList.toggle("hidden", isApk);
+    }
+
+
+    tabApk.addEventListener("click", () => setUploadMode("apk"));
+
+    tabPlay.addEventListener("click", () => setUploadMode("play_store"));
+
+
+    // ============================================================
+    // LOGO PREVIEW
+    // ============================================================
+
+    function handleLogoFile(file) {
+
+        if (!file) return;
+
+        if (!isImageFile(file)) {
+
+            showToast(
+                "Please select an image file for the logo.",
+                "error"
+            );
+
+            logoInput.value = "";
+
+            return;
+        }
+
+        logoFile = file;
+
+        const reader = new FileReader();
+
+        reader.onload = function(event) {
+
+            logoPreviewImg.src = event.target.result;
+
+            logoFileName.textContent = file.name;
+
+            logoFileSize.textContent = formatFileSize(file.size);
+
+            logoPreviewWrap.classList.add("show");
+
+            logoZone.style.display = "none";
+        };
+
+        reader.onerror = function() {
+
+            logoFile = null;
+
+            showToast(
+                "Could not preview the selected logo.",
+                "error"
+            );
+        };
+
+        reader.readAsDataURL(file);
+    }
+
+
+    logoInput.addEventListener("change", function() {
+
+        if (this.files && this.files.length > 0) {
+            handleLogoFile(this.files[0]);
+        }
+
+        this.value = "";
+    });
+
+
+    logoReplaceBtn.addEventListener("click", function(event) {
+
+        event.stopPropagation();
+
+        logoFile = null;
+
+        logoPreviewWrap.classList.remove("show");
+
+        logoZone.style.display = "flex";
+
+        logoInput.value = "";
+
+        logoPreviewImg.src = "#";
+    });
+
+
+    // ============================================================
+    // SCREENSHOTS
+    // ============================================================
+
+    function renderScreenshots() {
+
+        screenshotsGrid.innerHTML = "";
+
+        screenshotFiles.forEach((file, index) => {
+
+            const item = document.createElement("div");
+
+            item.className = "screenshot-item";
+
+            const image = document.createElement("img");
+
+            image.alt = `Screenshot ${index + 1}`;
+
+            const reader = new FileReader();
+
+            reader.onload = function(event) {
+                image.src = event.target.result;
+            };
+
+            reader.onerror = function() {
+
+                showToast(
+                    `Could not preview screenshot ${index + 1}.`,
+                    "error"
+                );
+            };
+
+            reader.readAsDataURL(file);
+
+            const removeButton = document.createElement("button");
+
+            removeButton.className = "screenshot-remove";
+
+            removeButton.type = "button";
+
+            removeButton.setAttribute(
+                "aria-label",
+                `Remove screenshot ${index + 1}`
+            );
+
+            const removeIcon = document.createElement("i");
+
+            removeIcon.className = "fas fa-times";
+
+            removeButton.appendChild(removeIcon);
+
+            removeButton.addEventListener("click", function(event) {
+
+                event.stopPropagation();
+
+                screenshotFiles.splice(index, 1);
+
+                renderScreenshots();
+            });
+
+            item.append(image, removeButton);
+
+            screenshotsGrid.appendChild(item);
+        });
+
+
+        const addBox = document.createElement("div");
+
+        addBox.className = "screenshot-add-box";
+
+        const addIcon = document.createElement("i");
+
+        addIcon.className = "fas fa-plus-circle";
+
+        const addText = document.createElement("span");
+
+        addText.textContent = "Add";
+
+        const input = document.createElement("input");
+
+        input.type = "file";
+
+        input.accept = "image/*";
+
+        input.multiple = true;
+
+        input.setAttribute("aria-label", "Add screenshots");
+
+        input.addEventListener("change", function() {
+
+            if (this.files) {
+                addScreenshotFiles(this.files);
+            }
+
+            this.value = "";
+        });
+
+        addBox.append(addIcon, addText, input);
+
+        screenshotsGrid.appendChild(addBox);
+
+        screenshotZone.style.display =
+            screenshotFiles.length > 0 ? "none" : "flex";
+    }
+
+
+    function addScreenshotFiles(files) {
+
+        let added = 0;
+
+        let rejected = 0;
+
+        for (const file of files) {
+
+            if (isImageFile(file)) {
+                screenshotFiles.push(file);
+                added++;
+            } else {
+                rejected++;
+            }
+        }
+
+        if (added > 0) {
+            renderScreenshots();
+        }
+
+        if (rejected > 0) {
+
+            showToast(
+                "Some files were skipped because they are not valid images.",
+                "error"
+            );
+        }
+
+        if (added === 0 && rejected === 0) {
+
+            showToast(
+                "Please select image files for screenshots.",
+                "error"
+            );
+        }
+    }
+
+
+    renderScreenshots();
+
+
+    screenshotInput.addEventListener("change", function() {
+
+        if (this.files && this.files.length > 0) {
+            addScreenshotFiles(this.files);
+        }
+
+        this.value = "";
+    });
+
+
+    // ============================================================
+    // APPLICATION FILE (APK ONLY)
+    // ============================================================
+
+    // Reads the first 4 bytes: a real APK is a ZIP and starts with PK\x03\x04.
+    async function hasZipSignature(file) {
+
+        try {
+
+            const buffer = await file.slice(0, 4).arrayBuffer();
+
+            const bytes = new Uint8Array(buffer);
+
+            return (
+                bytes.length === 4 &&
+                bytes[0] === 0x50 &&
+                bytes[1] === 0x4b &&
+                bytes[2] === 0x03 &&
+                bytes[3] === 0x04
+            );
+
+        } catch (error) {
+
+            return false;
+        }
+    }
+
+
+    function resetAppFileSelection() {
+
+        appFile = null;
+
+        apkAnalysisToken++;
+
+        isAnalyzingApk = false;
+
+        filePreviewWrap.classList.remove("show");
+
+        fileZone.style.display = "flex";
+
+        fileInput.value = "";
+
+        setStatus(apkStatus, null, null);
+
+        hideInfoCard(apkInfoCard);
+
+        updateUploadButton();
+    }
+
+
+    async function handleAppFile(file) {
+
+        if (!file) return;
+
+        const extension = getFileExtension(file.name);
+
+        if (extension !== "apk") {
+
+            showToast(
+                "Only Android .apk files are accepted. .aab, .ipa, .zip and other files are not allowed.",
+                "error"
+            );
+
+            fileInput.value = "";
+
+            return;
+        }
+
+        if (!ALLOWED_APK_MIME_TYPES.includes(file.type)) {
+
+            showToast(
+                "This file type is not a valid APK.",
+                "error"
+            );
+
+            fileInput.value = "";
+
+            return;
+        }
+
+        if (file.size <= 0) {
+
+            showToast("The selected APK file is empty.", "error");
+
+            fileInput.value = "";
+
+            return;
+        }
+
+        if (file.size > MAX_APK_SIZE_BYTES) {
+
+            showToast(
+                `The APK is too large. Maximum allowed size is ${MAX_APK_SIZE_MB} MB.`,
+                "error"
+            );
+
+            fileInput.value = "";
+
+            return;
+        }
+
+        if (!(await hasZipSignature(file))) {
+
+            showToast(
+                "The selected file is not a valid APK (invalid file signature).",
+                "error"
+            );
+
+            fileInput.value = "";
+
+            return;
+        }
+
+        appFile = file;
+
+        filePreviewName.textContent = file.name;
+
+        filePreviewSize.textContent = formatFileSize(file.size);
+
+        filePreviewWrap.classList.add("show");
+
+        fileZone.style.display = "none";
+
+        analyzeSelectedApk(file);
+    }
+
+
+    fileInput.addEventListener("change", function() {
+
+        if (this.files && this.files.length > 0) {
+            handleAppFile(this.files[0]);
+        }
+
+        this.value = "";
+    });
+
+
+    fileReplaceBtn.addEventListener("click", function(event) {
+
+        event.stopPropagation();
+
+        resetAppFileSelection();
+    });
+
+
+    // ============================================================
+    // NEW: APK METADATA EXTRACTION (via backend)
+    // ============================================================
+
+    async function analyzeSelectedApk(file) {
+
+        const token = ++apkAnalysisToken;
+
+        isAnalyzingApk = true;
+
+        updateUploadButton();
+
+        hideInfoCard(apkInfoCard);
+
+        setStatus(
+            apkStatus,
+            "loading",
+            "Reading APK information…"
+        );
+
+        try {
+
+            const formData = new FormData();
+
+            formData.append("apk", file, file.name);
+
+            const data = await callBackend("/api/apk/metadata", {
+                method: "POST",
+                body: formData
+            });
+
+            // The user replaced the file while this request was running.
+            if (token !== apkAnalysisToken) {
+                return;
+            }
+
+            fillField(appName, data.appName);
+
+            fillField(packageName, data.packageName);
+
+            fillField(version, data.versionName);
+
+            if (data.minAndroid) {
+                fillField(requiredOs, `${data.minAndroid} or later`);
+            }
+
+            if (Array.isArray(data.permissions) && data.permissions.length > 0) {
+                fillField(permissions, data.permissions.join(", "));
+            }
+
+            let iconUrl = null;
+
+            if (data.iconDataUrl) {
+
+                try {
+
+                    const iconFile = await dataUrlToFile(
+                        data.iconDataUrl,
+                        `${data.packageName || "app"}_icon`
+                    );
+
+                    if (token !== apkAnalysisToken) {
+                        return;
+                    }
+
+                    handleLogoFile(iconFile);
+
+                    iconUrl = data.iconDataUrl;
+
+                } catch (error) {
+
+                    console.warn("Could not use the extracted icon:", error);
+
+                    showToast(
+                        "The icon was extracted but could not be loaded. Please upload a logo manually.",
+                        "error"
+                    );
+                }
+            } else {
+
+                showToast(
+                    "The app icon could not be extracted from this APK. Please upload a logo manually.",
+                    "info",
+                    6000
+                );
+            }
+
+            renderInfoCard(
+                apkInfoCard,
+                data.appName || file.name,
+                iconUrl,
+                [
+                    { label: "Package", value: data.packageName },
+                    { label: "Version name", value: data.versionName },
+                    { label: "Version code", value: data.versionCode },
+                    { label: "Minimum Android", value: data.minAndroid || data.minSdkVersion },
+                    { label: "Target Android", value: data.targetAndroid || data.targetSdkVersion },
+                    { label: "Permissions", value: Array.isArray(data.permissions) ? data.permissions.length : "" },
+                    { label: "APK size", value: formatFileSize(file.size) }
+                ]
+            );
+
+            const warnings = Array.isArray(data.warnings) ? data.warnings : [];
+
+            setStatus(
+                apkStatus,
+                "success",
+                warnings.length > 0
+                    ? `APK information extracted. ${warnings.join(" ")}`
+                    : "APK information extracted. You can edit any field below."
+            );
+
+        } catch (error) {
+
+            if (token !== apkAnalysisToken) {
+                return;
+            }
+
+            console.error("APK analysis failed:", error);
+
+            setStatus(
+                apkStatus,
+                "error",
+                `${error.message} You can still fill in the details manually.`
+            );
+
+            showToast(error.message, "error", 7000);
+
+        } finally {
+
+            if (token === apkAnalysisToken) {
+
+                isAnalyzingApk = false;
+
+                updateUploadButton();
+            }
+        }
+    }
+
+
+    // ============================================================
+    // NEW: PLAY STORE LINK / PACKAGE NAME PARSING
+    // ============================================================
+
+    const PACKAGE_NAME_PATTERN =
+        /^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$/;
+
+    function parsePlayStoreInput(rawValue) {
+
+        const raw = String(rawValue || "").trim();
+
+        if (!raw || raw.length > 300) {
+            return null;
+        }
+
+        let packageId = null;
+
+        if (/^https?:\/\//i.test(raw)) {
+
+            let url;
+
+            try {
+                url = new URL(raw);
+            } catch (error) {
+                return null;
+            }
+
+            if (
+                url.hostname !== "play.google.com" ||
+                !/^\/store\/apps\/details\/?$/.test(url.pathname)
+            ) {
+                return null;
+            }
+
+            packageId = url.searchParams.get("id");
+
+        } else {
+
+            packageId = raw;
+        }
+
+        if (
+            !packageId ||
+            packageId.length > 150 ||
+            !PACKAGE_NAME_PATTERN.test(packageId)
+        ) {
+            return null;
+        }
+
+        return {
+            packageId,
+            playStoreUrl:
+                `https://play.google.com/store/apps/details?id=${packageId}`
+        };
+    }
+
+
+    function validatePlayInput() {
+
+        const valid = Boolean(parsePlayStoreInput(playInput.value));
+
+        playInputMessage.classList.toggle("show", !valid);
+
+        playInputGroup.classList.toggle("error", !valid);
+
+        return valid;
+    }
+
+
+    function updateFetchPlayButton() {
+
+        fetchPlayBtn.disabled =
+            isFetchingPlay ||
+            !authChecked ||
+            !currentUser ||
+            playInput.value.trim().length === 0;
+    }
+
+
+    playInput.addEventListener("input", () => {
+
+        if (parsePlayStoreInput(playInput.value)) {
+
+            playInputMessage.classList.remove("show");
+
+            playInputGroup.classList.remove("error");
+        }
+
+        updateFetchPlayButton();
+    });
+
+
+    playInput.addEventListener("blur", () => {
+
+        if (playInput.value.trim().length > 0) {
+            validatePlayInput();
+        }
+    });
+
+
+    playInput.addEventListener("keydown", (event) => {
+
+        if (event.key === "Enter") {
+
+            event.preventDefault();
+
+            fetchPlayStoreInformation();
+        }
+    });
+
+
+    // ============================================================
+    // NEW: PLAY STORE METADATA FETCH (via backend)
+    // ============================================================
+
+    async function fetchPlayStoreInformation() {
+
+        if (isFetchingPlay) {
+            return;
+        }
+
+        if (!validatePlayInput()) {
+
+            showToast(
+                "Enter a valid Google Play URL or package name.",
+                "error"
+            );
+
+            return;
+        }
+
+        const token = ++playFetchToken;
+
+        isFetchingPlay = true;
+
+        updateFetchPlayButton();
+
+        fetchPlayBtn.innerHTML =
+            '<i class="fas fa-spinner fa-spin"></i> Fetching…';
+
+        hideInfoCard(playInfoCard);
+
+        setStatus(
+            playStatus,
+            "loading",
+            "Fetching information from Google Play…"
+        );
+
+        try {
+
+            const data = await callBackend("/api/playstore/metadata", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ input: playInput.value.trim() })
+            });
+
+            if (token !== playFetchToken) {
+                return;
+            }
+
+            fillField(appName, data.appName);
+
+            fillField(packageName, data.packageName);
+
+            fillField(category, data.category);
+
+            // Optional extras are only filled when the field is still empty,
+            // so nothing the user typed is overwritten.
+            if (!developer.value.trim()) fillField(developer, data.developer);
+
+            if (!version.value.trim()) fillField(version, data.version);
+
+            if (!requiredOs.value.trim()) fillField(requiredOs, data.requiredOs);
+
+            if (!description.value.trim()) fillField(description, data.description);
+
+            if (!releaseNotes.value.trim()) fillField(releaseNotes, data.releaseNotes);
+
+            if (Number.isFinite(data.averageRating)) {
+                averageRatingInput.value = String(data.averageRating);
+            }
+
+            if (data.appDataSize) {
+
+                playDataSizeInput.value = data.appDataSize;
+
+                playDataSizeHint.textContent =
+                    "Retrieved from Google Play. You can edit it.";
+
+            } else {
+
+                playDataSizeInput.focus({ preventScroll: true });
+
+                playDataSizeHint.textContent =
+                    "Google Play did not provide a reliable size. Enter it manually (optional).";
+            }
+
+            let logoShown = null;
+
+            if (data.logoDataUrl) {
+
+                try {
+
+                    const logo = await dataUrlToFile(
+                        data.logoDataUrl,
+                        `${data.packageName || "app"}_logo`
+                    );
+
+                    if (token !== playFetchToken) {
+                        return;
+                    }
+
+                    handleLogoFile(logo);
+
+                    logoShown = data.logoDataUrl;
+
+                } catch (error) {
+
+                    console.warn("Could not use the Play Store logo:", error);
+                }
+            }
+
+            renderInfoCard(
+                playInfoCard,
+                data.appName || data.packageName,
+                logoShown,
+                [
+                    { label: "Package", value: data.packageName },
+                    { label: "Category", value: data.category },
+                    { label: "Developer", value: data.developer },
+                    { label: "Average rating", value: Number.isFinite(data.averageRating) ? data.averageRating : "" },
+                    { label: "App data size", value: data.appDataSize }
+                ]
+            );
+
+            const warnings = Array.isArray(data.warnings) ? data.warnings : [];
+
+            setStatus(
+                playStatus,
+                "success",
+                warnings.length > 0
+                    ? `App information fetched. ${warnings.join(" ")}`
+                    : "App information fetched. You can edit any field below."
+            );
+
+        } catch (error) {
+
+            if (token !== playFetchToken) {
+                return;
+            }
+
+            console.error("Play Store fetch failed:", error);
+
+            setStatus(
+                playStatus,
+                "error",
+                `${error.message} You can still enter the app details manually.`
+            );
+
+            showToast(error.message, "error", 7000);
+
+        } finally {
+
+            if (token === playFetchToken) {
+
+                isFetchingPlay = false;
+
+                fetchPlayBtn.innerHTML =
+                    '<i class="fas fa-download"></i> Fetch App Information';
+
+                updateFetchPlayButton();
+            }
+        }
+    }
+
+
+    fetchPlayBtn.addEventListener("click", fetchPlayStoreInformation);
+
+
+    // ============================================================
+    // FORM VALIDATION
+    // ============================================================
+
+    function validateField(item) {
+
+        const valid =
+            item.input.value.trim().length > 0;
+
+        item.message.classList.toggle("show", !valid);
+
+        item.group.classList.toggle("error", !valid);
+
+        return valid;
+    }
+
+
+    function validateAll() {
+
+        let allValid = true;
+
+        for (const item of validationElements) {
+
+            if (!validateField(item)) {
+                allValid = false;
+            }
+        }
+
+        return allValid;
+    }
+
+
+    validationElements.forEach(item => {
+
+        item.input.addEventListener("blur", () => {
+            validateField(item);
+        });
+
+        item.input.addEventListener("input", () => {
+
+            if (item.input.value.trim().length > 0) {
+
+                item.message.classList.remove("show");
+
+                item.group.classList.remove("error");
+            }
+        });
+    });
+
+
+    // ============================================================
+    // DRAG AND DROP
+    // ============================================================
+
+    function setupDrop(zone, handler) {
+
+        zone.addEventListener("dragover", function(event) {
+
+            event.preventDefault();
+
+            this.classList.add("dragover");
+        });
+
+        zone.addEventListener("dragleave", function() {
+
+            this.classList.remove("dragover");
+        });
+
+        zone.addEventListener("drop", function(event) {
+
+            event.preventDefault();
+
+            this.classList.remove("dragover");
+
+            const files = event.dataTransfer.files;
+
+            if (files && files.length > 0) {
+                handler(files);
+            }
+        });
+    }
+
+
+    setupDrop(logoZone, function(files) {
+
+        if (files.length > 0 && isImageFile(files[0])) {
+
+            handleLogoFile(files[0]);
+
+        } else {
+
+            showToast(
+                "Please drop an image file for the logo.",
+                "error"
+            );
+        }
+    });
+
+
+    setupDrop(screenshotZone, function(files) {
+
+        addScreenshotFiles(files);
+    });
+
+
+    setupDrop(fileZone, function(files) {
+
+        if (files.length > 0) {
+            handleAppFile(files[0]);
+        }
+    });
+
+
+    // ============================================================
+    // SUPABASE STORAGE UPLOAD
+    // ============================================================
+
+    async function uploadToSupabase(bucket, path, file) {
+
+        const { error } = await supabase.storage
+            .from(bucket)
+            .upload(path, file, {
+                cacheControl: "3600",
+                upsert: false,
+                contentType: file.type || undefined
+            });
+
+        if (error) {
+            throw error;
+        }
+
+
+        const { data: publicData } = supabase.storage
+            .from(bucket)
+            .getPublicUrl(path);
+
+
+        if (!publicData || !publicData.publicUrl) {
+
+            await deleteFromSupabase(bucket, path);
+
+            throw new Error(
+                `Could not generate public URL for ${bucket}.`
+            );
+        }
+
+
+        return {
+            publicUrl: publicData.publicUrl,
+            path,
+            bucket
+        };
+    }
+
+
+    // ============================================================
+    // SUPABASE FILE CLEANUP
+    // ============================================================
+
+    async function deleteFromSupabase(bucket, path) {
+
+        try {
+
+            const { error } = await supabase.storage
+                .from(bucket)
+                .remove([path]);
+
+            if (error) {
+
+                console.warn(
+                    "Supabase cleanup failed:",
+                    bucket,
+                    path,
+                    error
+                );
+            }
+
+        } catch (error) {
+
+            console.warn(
+                "Supabase cleanup exception:",
+                error
+            );
+        }
+    }
+
+
+    async function cleanupUploadedFiles(uploadedFiles) {
+
+        for (const file of uploadedFiles) {
+
+            await deleteFromSupabase(
+                file.bucket,
+                file.path
+            );
+        }
+    }
+
+
+    // ============================================================
+    // UNIQUE SUPABASE FILE PATHS
+    // ============================================================
+
+    function createStoragePath(uploadId, file, index = null) {
+
+        const safeName = getSafeFileName(file.name);
+
+        if (index !== null) {
+
+            return `${uploadId}/screenshot_${index}_${safeName}`;
+        }
+
+        return `${uploadId}/${safeName}`;
+    }
+
+
+    // ============================================================
+    // FIRESTORE DOCUMENT SIZE ESTIMATION
+    // ============================================================
+
+    function estimateDocumentSize(documentData) {
+
+        const serialized = JSON.stringify(documentData);
+
+        return new TextEncoder().encode(serialized).length;
+    }
+
+
+    // ============================================================
+    // SAVE APPLICATION TO store/HLkJZNcBt9XnAACciW2sZHNfmkS2
+    // ============================================================
+
+    async function saveAppToStorage1(appData, expectedUid) {
+
+        const authenticatedUser =
+            getCurrentAuthenticatedUser(expectedUid);
+
+        if (!authenticatedUser.uid) {
+
+            throw new Error(
+                "Authentication is required before saving."
+            );
+        }
+
+
+        return await runTransaction(
+            db,
+
+            async (transaction) => {
+
+                const transactionUser =
+                    getCurrentAuthenticatedUser(expectedUid);
+
+                if (
+                    transactionUser.uid !== authenticatedUser.uid
+                ) {
+
+                    throw new Error(
+                        "Authentication changed before the Firestore save."
+                    );
+                }
+
+
+                const snapshot = await transaction.get(
+                    STORAGE_DOCUMENT_REF
+                );
+
+                const existingData = snapshot.exists()
+                    ? snapshot.data()
+                    : {};
+
+
+                const appKey = getNextAppKey(existingData);
+
+
+                const candidateData = {
+
+                    ...existingData,
+
+                    [appKey]: {
+                        ...appData
+                    }
+                };
+
+
+                const estimatedSize =
+                    estimateDocumentSize(candidateData) + 2048;
+
+
+                if (
+                    estimatedSize > SAFE_DOCUMENT_SIZE_LIMIT
+                ) {
+
+                    throw new Error(
+                        "The Firestore document is too large for another app record. " +
+                        "The save was stopped to protect the existing records and remain " +
+                        "below Firestore's 1 MiB document limit."
+                    );
+                }
+
+
+                const finalAppData = {
+                    ...appData
+                };
+
+
+                transaction.set(
+                    STORAGE_DOCUMENT_REF,
+
+                    {
+                        [appKey]: finalAppData
+                    },
+
+                    {
+                        merge: true
+                    }
+                );
+
+
+                return {
+                    appKey
+                };
+
+            },
+
+            {
+                maxAttempts: 10
+            }
+        );
+    }
+
+
+    // ============================================================
+    // BUILD APPLICATION RECORD
+    // APK upload and Play Store link share the same base record.
+    // averageRating (Play Store, numeric) and stars (existing
+    // 5-element count array) are completely independent fields.
+    // ============================================================
+
+    function buildApplicationRecord(
+        logoUrl,
+        screenshotUrls,
+        appFileUrl,
+        mode = uploadMode
+    ) {
+
+        const isPlayStore = mode === "play_store";
+
+        const record = {
+
+            appName: appName.value.trim(),
+
+            packageName: packageName.value.trim(),
+
+            category: category.value.trim(),
+
+            // NEW FIRESTORE FILTER FIELD
+            // Optional field: always saved, even when empty.
+            filter: filter.value.trim(),
+
+            tags: parseCommaSeparated(tags.value),
+
+            description: description.value.trim(),
+
+            permissions: parseCommaSeparated(
+                permissions.value
+            ),
+
+            requiredOs: requiredOs.value.trim(),
+
+            version: version.value.trim(),
+
+            developer: developer.value.trim(),
+
+            releaseNotes: releaseNotes.value.trim(),
+
+            dataSafety: dataSafety.value.trim(),
+
+            logoUrl,
+
+            screenshotUrls,
+
+            // Play Store records have no APK, so this stays an empty
+            // string (never a dummy or Play Store URL).
+            appFileUrl: isPlayStore ? "" : appFileUrl,
+
+            appDataSize: isPlayStore
+                ? playDataSizeInput.value.trim()
+                : formatFileSize(appFile.size),
+
+            downloads: 0,
+
+            // Five rating levels:
+            // Index 0 = 1-star
+            // Index 1 = 2-star
+            // Index 2 = 3-star
+            // Index 3 = 4-star
+            // Index 4 = 5-star
+            stars: [0, 0, 0, 0, 0]
+        };
+
+        if (!isPlayStore) {
+
+            record.uploadType = "apk";
+
+            record.sourceType = "uploaded_apk";
+
+            return record;
+        }
+
+        const parsedPlay = parsePlayStoreInput(playInput.value);
+
+        const ratingText = averageRatingInput.value.trim();
+
+        const ratingNumber = ratingText === ""
+            ? null
+            : Number(ratingText);
+
+        record.uploadType = "play_store";
+
+        record.sourceType = "google_play";
+
+        record.playStoreUrl = parsedPlay
+            ? parsedPlay.playStoreUrl
+            : "";
+
+        record.averageRating = Number.isFinite(ratingNumber)
+            ? ratingNumber
+            : null;
+
+        return record;
+    }
+
+
+    // ============================================================
+    // MAIN UPLOAD PROCESS
+    // ============================================================
+
+    async function handleUpload() {
+
+        if (isUploading || uploadSucceeded) {
+            return;
+        }
+
+
+        // 1. Firebase authentication check.
+
+        let authenticatedUser;
+
+        try {
+
+            authenticatedUser = getCurrentAuthenticatedUser();
+
+        } catch (error) {
+
+            showToast(
+                "Authentication is required. Please sign in before uploading.",
+                "error"
+            );
+
+            return;
+        }
+
+
+        // 2. Validate form.
+
+        if (!validateAll()) {
+
+            const firstError = document.querySelector(
+                ".form-group.error"
+            );
+
+            if (firstError) {
+
+                firstError.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+                firstError.querySelector(
+                    "input, textarea"
+                )?.focus();
+            }
+
+            return;
+        }
+
+
+        // 2b. Method-specific validation.
+
+        if (uploadMode === "play_store") {
+
+            if (!validatePlayInput()) {
+
+                playInputGroup.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+                showToast(
+                    "Enter a valid Google Play URL or package name.",
+                    "error"
+                );
+
+                return;
+            }
+
+            const ratingText = averageRatingInput.value.trim();
+
+            if (ratingText !== "") {
+
+                const ratingNumber = Number(ratingText);
+
+                if (
+                    !Number.isFinite(ratingNumber) ||
+                    ratingNumber < 0 ||
+                    ratingNumber > 5
+                ) {
+
+                    showToast(
+                        "Average rating must be a number between 0 and 5.",
+                        "error"
+                    );
+
+                    averageRatingInput.focus();
+
+                    return;
+                }
+            }
+        }
+
+
+        // 3. Logo validation.
+
+        if (!logoFile) {
+
+            showToast(
+                "Please upload an app logo.",
+                "error"
+            );
+
+            logoZone.style.borderColor = "#ff3b30";
+
+            window.setTimeout(() => {
+                logoZone.style.borderColor = "";
+            }, 2000);
+
+            return;
+        }
+
+
+        // 4. App file validation (APK method only).
+
+        if (uploadMode === "apk" && !appFile) {
+
+            showToast(
+                "Please upload the APK file.",
+                "error"
+            );
+
+            fileZone.style.borderColor = "#ff3b30";
+
+            window.setTimeout(() => {
+                fileZone.style.borderColor = "";
+            }, 2000);
+
+            return;
+        }
+
+
+        // 5. Screenshots are optional.
+
+        if (screenshotFiles.length === 0) {
+
+            const confirmed = window.confirm(
+                "No screenshots uploaded. Continue without screenshots?"
+            );
+
+            if (!confirmed) {
+                return;
+            }
+        }
+
+
+        // 6. Prevent duplicate uploads.
+
+        isUploading = true;
+
+        updateUploadButton();
+
+        setUploadProgress("Preparing upload...");
+
+
+        const uploadId = createUniqueId();
+
+        const uploadedFiles = [];
+
+        let firestoreSaved = false;
+
+        // Remember which method this upload was started with.
+        const modeAtStart = uploadMode;
+
+
+        try {
+
+            getCurrentAuthenticatedUser(
+                authenticatedUser.uid
+            );
+
+
+            // ----------------------------------------------------
+            // 7. UPLOAD LOGO TO logo BUCKET
+            // ----------------------------------------------------
+
+            setUploadProgress("Uploading logo...");
+
+            const logoPath = createStoragePath(
+                uploadId,
+                logoFile
+            );
+
+            const logoResult = await uploadToSupabase(
+                BUCKET_LOGO,
+                logoPath,
+                logoFile
+            );
+
+            uploadedFiles.push({
+                bucket: BUCKET_LOGO,
+                path: logoResult.path
+            });
+
+            const logoUrl = logoResult.publicUrl;
+
+
+            // ----------------------------------------------------
+            // 8. UPLOAD APK FILE TO apk BUCKET (APK method only)
+            // ----------------------------------------------------
+
+            let appFileUrl = "";
+
+            if (modeAtStart === "apk") {
+
+                setUploadProgress("Uploading APK file...");
+
+                const appFilePath = createStoragePath(
+                    uploadId,
+                    appFile
+                );
+
+                const appFileResult = await uploadToSupabase(
+                    BUCKET_APP_FILE,
+                    appFilePath,
+                    appFile
+                );
+
+                uploadedFiles.push({
+                    bucket: BUCKET_APP_FILE,
+                    path: appFileResult.path
+                });
+
+                appFileUrl = appFileResult.publicUrl;
+            }
+
+
+            // ----------------------------------------------------
+            // 9. UPLOAD SCREENSHOTS TO picture BUCKET
+            // ----------------------------------------------------
+
+            setUploadProgress("Uploading screenshots...");
+
+            const screenshotUrls = [];
+
+            for (
+                let index = 0;
+                index < screenshotFiles.length;
+                index++
+            ) {
+
+                setUploadProgress(
+                    `Uploading screenshots (${index + 1}/${screenshotFiles.length})...`
+                );
+
+                const screenshot = screenshotFiles[index];
+
+                const screenshotPath = createStoragePath(
+                    uploadId,
+                    screenshot,
+                    index + 1
+                );
+
+                const screenshotResult = await uploadToSupabase(
+                    BUCKET_SCREENSHOT,
+                    screenshotPath,
+                    screenshot
+                );
+
+                uploadedFiles.push({
+                    bucket: BUCKET_SCREENSHOT,
+                    path: screenshotResult.path
+                });
+
+                screenshotUrls.push(
+                    screenshotResult.publicUrl
+                );
+            }
+
+
+            // ----------------------------------------------------
+            // 10. VERIFY AUTHENTICATED USER AGAIN
+            // ----------------------------------------------------
+
+            const userBeforeSave =
+                getCurrentAuthenticatedUser(
+                    authenticatedUser.uid
+                );
+
+
+            const finalData = buildApplicationRecord(
+                logoUrl,
+                screenshotUrls,
+                appFileUrl,
+                modeAtStart
+            );
+
+
+            // ----------------------------------------------------
+            // 11. SAVE TO FIRESTORE
+            // ----------------------------------------------------
+
+            setUploadProgress("Saving to Firestore...");
+
+            const savedResult = await saveAppToStorage1(
+                finalData,
+                userBeforeSave.uid
+            );
+
+
+            firestoreSaved = true;
+
+
+            // ----------------------------------------------------
+            // 12. SUCCESS
+            // ----------------------------------------------------
+
+            uploadSucceeded = true;
+
+            console.log(
+                "Application successfully saved:",
+                savedResult.appKey
+            );
+
+            console.log(
+                "Firestore document:",
+                "store/HLkJZNcBt9XnAACciW2sZHNfmkS2"
+            );
+
+            console.log(
+                "Saved application filter:",
+                finalData.filter
+            );
+
+            console.log(
+                "Saved application upload type:",
+                finalData.uploadType
+            );
+
+            showToast(
+                `App uploaded successfully! Saved as ${savedResult.appKey}.`,
+                "success",
+                1500
+            );
+
+
+            // ----------------------------------------------------
+            // 13. REDIRECT
+            // ----------------------------------------------------
+
+            window.setTimeout(() => {
+
+                window.location.replace("index.html");
+
+            }, 1500);
+
+
+        } catch (error) {
+
+            console.error(
+                "Application upload failed:",
+                error
+            );
+
+
+            // ----------------------------------------------------
+            // 14. CLEANUP
+            // ----------------------------------------------------
+
+            if (!firestoreSaved) {
+
+                await cleanupUploadedFiles(
+                    uploadedFiles
+                );
+            }
+
+
+            let errorMessage =
+                error && error.message
+                    ? error.message
+                    : "Upload failed. Please try again.";
+
+
+            if (
+                error &&
+                (
+                    error.code === "permission-denied" ||
+                    error.code === "unauthenticated"
+                )
+            ) {
+
+                errorMessage =
+                    "Authentication or Firestore permission was denied. " +
+                    "Please check your signed-in account and Firestore security rules.";
+            }
+
+
+            showToast(
+                errorMessage,
+                "error",
+                7000
+            );
+
+
+        } finally {
+
+            isUploading = false;
+
+            if (!firestoreSaved) {
+                updateUploadButton();
+            }
+        }
+    }
+
+
+    // ============================================================
+    // UPLOAD BUTTON
+    // ============================================================
+
+    uploadBtn.addEventListener(
+        "click",
+        handleUpload
+    );
+
+
+    // ============================================================
+    // BACK BUTTON
+    // ============================================================
+
+    document
+        .querySelector(".header-back")
+        .addEventListener("click", function() {
+
+            window.location.href = "index.html";
+        });
+
+
+    // ============================================================
+    // KEYBOARD NAVIGATION
+    // ============================================================
+
+    const keyboardInputs = [
+
+        appName,
+        packageName,
+        category,
+
+        // NEW FILTER INPUT IN KEYBOARD NAVIGATION
+        filter,
+
+        tags,
+        description,
+        permissions,
+        requiredOs,
+        version,
+        developer,
+        releaseNotes,
+        dataSafety
+    ];
+
+
+    keyboardInputs.forEach((input, index) => {
+
+        input.addEventListener("keydown", function(event) {
+
+            if (
+                event.key === "Enter" &&
+                this.tagName !== "TEXTAREA"
+            ) {
+
+                event.preventDefault();
+
+                const nextInput = keyboardInputs[index + 1];
+
+                if (nextInput) {
+
+                    nextInput.focus();
+
+                } else {
+
+                    uploadBtn.focus();
+                }
+            }
+        });
+    });
+
+
+    // ============================================================
+    // FIREBASE AUTHENTICATION STATE OBSERVER
+    // ============================================================
+
+    onAuthStateChanged(
+
+        auth,
+
+        (user) => {
+
+            authChecked = true;
+
+            if (user) {
+
+                currentUser = user;
+
+                updateUploadButton();
+
+                updateFetchPlayButton();
+
+                console.log(
+                    "Authenticated user:",
+                    user.uid
+                );
+
+            } else {
+
+                currentUser = null;
+
+                updateUploadButton();
+
+                updateFetchPlayButton();
+
+                showToast(
+                    "Authentication required. Please sign in to upload an app.",
+                    "error",
+                    6000
+                );
+
+                console.log(
+                    "No authenticated user. Upload is disabled."
+                );
+            }
+        },
+
+
+        (error) => {
+
+            console.error(
+                "Firebase authentication state error:",
+                error
+            );
+
+            authChecked = true;
+
+            currentUser = null;
+
+            updateUploadButton();
+
+            updateFetchPlayButton();
+
+            showToast(
+                "Authentication could not be verified. Upload is disabled. Please check your connection or sign-in status.",
+                "error",
+                7000
+            );
+        }
+    );
+
+
+    // ============================================================
+    // INITIAL PAGE STATE
+    // ============================================================
+
+    uploadBtn.disabled = true;
+
+    setUploadMode("apk");
+
+    console.log(
+        "App Upload System initialized."
+    );
+
+    console.log(
+        "Only permitted Firestore document: store/HLkJZNcBt9XnAACciW2sZHNfmkS2"
+    );
+
+    console.log(
+        "Application records use timestamp_random keys."
+    );
+
+    console.log(
+        "Application key format: UNIX_TIMESTAMP_8_RANDOM_CHARACTERS"
+    );
+
+    console.log(
+        "Supabase buckets:",
+        BUCKET_APP_FILE,
+        BUCKET_LOGO,
+        BUCKET_SCREENSHOT
+    );
+
+    console.log(
+        "Supabase Project:",
+        SUPABASE_URL
+    );
+
+    console.log(
+        "Firebase Authentication protection enabled."
+    );
+
+    console.log(
+        "Automatic login-page navigation is disabled."
+    );
+
+    console.log(
+        "Timestamp-based unique application key allocation enabled."
+    );
+
+    console.log(
+        "Firestore document size protection enabled."
+    );
+
+    console.log(
+        "Optional Filter field and Firestore storage enabled."
+    );
+
+    console.log(
+        "Upload methods enabled: APK Upload, Play Store Link."
+    );
+
+    console.log(
+        "Backend API URL:",
+        BACKEND_API_URL
+    );
+
 </script>
-<script>
-/* ===== Responsive banner ads: exactly one configuration is loaded for the active device class ===== */
-(function(){'use strict';
-var ADS={
-  mobile:{key:'a6afdde1733aa94f600627c10ca9c447',width:320,height:50,src:'https://bauval.org/22/a6afdde1733aa94f600627c10ca9c447'},
-  tablet:{key:'369dd51f1bbc2a618cba8b4043df7672',width:468,height:60,src:'https://bauval.org/22/369dd51f1bbc2a618cba8b4043df7672'},
-  desktop:{key:'f78de31e65a94654f163993846be98bb',width:728,height:90,src:'https://bauval.org/22/f78de31e65a94654f163993846be98bb'}
-};
-var bar=document.getElementById('adbar'),slot=document.getElementById('adslot');
-if(!bar||!slot||!window.matchMedia)return;
-var mqT=window.matchMedia('(min-width:600px)'),mqD=window.matchMedia('(min-width:1024px)');
-var current=null,timer=null,seq=0;
-function category(){return mqD.matches?'desktop':mqT.matches?'tablet':'mobile'}
-function load(cat){
-  if(cat===current)return;               /* same class: never reload (navigation, re-render, resize within a class) */
-  current=cat;var my=++seq,cfg=ADS[cat];
-  slot.textContent='';                   /* drop the previous class's ad before loading the new one */
-  bar.dataset.cat=cat;bar.hidden=false;
-  window.atOptions={key:cfg.key,format:'iframe',height:cfg.height,width:cfg.width,params:{}};
-  var sc=document.createElement('script');
-  sc.async=true;
-  sc.setAttribute('data-cfasync','false');
-  sc.src=cfg.src;
-  sc.onerror=function(){if(my===seq){bar.hidden=true;current=null}};  /* ad unavailable: collapse, retry on next class change */
-  slot.appendChild(sc);                  /* appended inside the slot so the ad renders in place */
-}
-function check(){clearTimeout(timer);timer=setTimeout(function(){load(category())},250)}
-[mqT,mqD].forEach(function(m){if(m.addEventListener)m.addEventListener('change',check);else if(m.addListener)m.addListener(check)});
-window.addEventListener('orientationchange',check);
-load(category());
-})();
-</script>
+
 </body>
-  </html>
+</html>
